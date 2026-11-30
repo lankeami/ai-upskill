@@ -1,80 +1,139 @@
 ---
 layout: report
-title: "AI Daily Report — 2026-11-29"
-date: 2026-11-29
-companies: ["anthropic", "google", "openai", "Other/Independent"]
-item_count: 29
-podcast_url: https://github.com/lankeami/ai-upskill/releases/download/podcast-2026-11-29/2026-11-29.mp3
+title: "AI Daily Report — 2026-11-30"
+date: 2026-11-30
+companies: ["anthropic", "google", "meta", "openai", "xai", "Other/Independent"]
+item_count: 56
 permalink: /today
 ---
 
-# AI Daily Report — 2026-11-29
+# AI Daily Report — 2026-11-30
 
 ## anthropic
-- **Anthropic denies that Claude is ‘trained to sabotage work’** — [TechCrunch AI](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/)
-  Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.
-- **Evidence Claude silently degrades output, instructed to hide it from the user** — [Hacker News](https://twitter.com/nixonist/status/2126542374914650114)
-  I was having Claude translate whole copyrighted books, which it had no problem with as long as they weren't political. As soon as I wanted it to compile materials from Unqualified Reservations, it sta…
-- **Does Task Framing Change How Claude Code Works? A Preliminary Study** — [Hacker News](https://xinyadu.github.io/blog/claude-code-sabotage.html)
+- **Anthropic’s CEO is still calling for someone to put the brakes on AI** — [The Verge AI](https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown)
+  Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei la…
+- **Anthropic delays its next AI model as Amodei calls for laws to slow the frontier** — [TechCrunch AI](https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/)
+  Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.
+- **Cryptanalytic result from Anthropic: paper title leaked** — [Hacker News](https://twitter.com/justalexoki/status/2127397764250456277)
+  "Quasi-polynomial quantum algorithms for integral lattices and module lattices of small rank over power-of-two cyclotomic rings"
+- **We Must Pace the Frontier, Part 2** — [Hacker News](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)
+  Dario Amodei is the CEO of Anthropic, a public benefit corporation dedicated to building AI systems that are steerable, interpretable and safe.
+- **Quantum Quasi-polynomial algorithms for lattice problems** — [Hacker News](https://scottaaronson.blog/?p=10405)
+  So, it appears that Anthropic is going to imminently release a paper entitled “Quasi-Polynomial Quantum Algorithms for Integral Lattices and Module Lattices of Small Rank Over Power-of-Two Cy…
+- **People report Claude sabotages any ML-related projects/tasks** — [Hacker News](https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/)
+- **US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud** — [Hacker News](https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud)
+  Verified public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense, available in AWS GovCloud (US).
+- **Claude and I found a dwarf planet candidate** — [Hacker News](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate)
+  It's the ~50th largest known object in our entire solar system.
+- **Anthropic has made a major breakthrough in theoretical cryptanalysis** — [Hacker News](https://twitter.com/AndrewCurran_/status/2127127873802911864)
+  Anthropic has made a major breakthrough in theoretical cryptanalysis. The results were presented less than two weeks ago, on November 17th, at an invitation-only gathering called the Lattice Frontier …
+- **TrojanMaxxing: One-shotting VLM backdoors with weight-space programming** — [Hacker News](https://arxiv.org/abs/2611.27425)
+  Recent work shows that large language models (LLMs) can reason directly about the weights of other neural networks. Given only a natural-language objective, an LLM can inspect a model's weights, under…
 
 ## google
-- **Google account banned due to Gemini usage** — [Hacker News](https://twitter.com/complex_maths/status/2126864616538165581)
-  I’ve been a Gmail user for close to twenty years, and a Google user almost since its inception. This shit absolutely terrifies me about using Gemini and the Family Sharing aspects of the plan(s). Gett…
+- **Amazon launches AI office apps to challenge Microsoft and Google** — [The Verge AI](https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides)
+  Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Qui…
+- **New AI-driven chemistry discovery points the way to ‘alien science’** — [TechCrunch AI](https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/)
+  Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.
+- **Google backtracks on controversial AI training policy** — [TechCrunch AI](https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/)
+  The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.
+- **Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google** — [TechCrunch AI](https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/)
+  AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.
+- **I built an LLM where Gemini 4 wrote the initial weights as code** — [Hacker News](https://weights-as-code.pages.dev/)
+  An LLM writes 97% of a language model's stored weights as code. 11% lower perplexity at the same size, and continual knowledge updates without training.
+- **Banned from Google?** — [Hacker News](https://bannedfromgoogle.com/)
+  Choose whether you have been banned or are planning ahead, then replace Gmail, Google sign-in, Photos, Drive, passwords, and other Google dependencies with clear migration steps.
 - **Google Antigravity ACP using "custom-agent" consumes 4x quota per token** — [Hacker News](https://github.com/google-antigravity/antigravity-cli/issues/1890)
   Antigravity CLI Version 1.5.17 (regressed vs 1.5.16) Environment Context OS: Linux x86_64 (Fedora 45) Shell: bash Terminal Emulator: not applicable (reproduced via headless agy acp stdio client) Ru...
-- **Google will soon share Android developers' addresses publicly** — [Hacker News](https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/)
-  Google is getting flak for its decision to publish Android developers’ identifying information around the world to comply with European laws.
+- **"Yesterday, OpenRouter users spent more on models from Google than Anthropic"** — [Hacker News](https://twitter.com/OpenRouter/status/2127441848339988867)
+  Yesterday, OpenRouter users spent more on models from Google than from Anthropic for the first time in 2026.
+
+Google was also the top model maker by total spend across the platform.
+
+If you'd like to …
+
+## meta
+- **Homomorphically Encrypted Llama3-8B at 2 tokens/sec** — [Hacker News](https://www.jeremykun.com/2026/11/30/belfort-fhe-llama/)
+  Today Belfort released a demo showing HE-encrypted LLM inference at nearly 2 tokens per second. You can try it here. Here’s a screencap of my session.
+My sample session of Belfort’s demo, for the ques…
+- **Porting Old Llamasoft Games to iOS** — [Hacker News](https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/)
+  Overview
 
 ## openai
-- **OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’** — [TechCrunch AI](https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/)
-  After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.
+- **OpenAI countersues Apple for allegedly stealing trade secrets** — [The Verge AI](https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit)
+  Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the count…
+- **Apple’s improving Siri AI responses through licensing deals with several news publishers** — [The Verge AI](https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc)
+  Following companies like Meta, Anthropic, and OpenAI, today Apple also announced "commercial partnerships" with several news publishers with the goal of expanding Siri AI's ability to respond with "ac…
+- **OpenAI echoes Anthropic’s call to pace AI, minus the details** — [TechCrunch AI](https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/)
+  A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.
+- **OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.** — [TechCrunch AI](https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/)
+  OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.
+- **CrowdGPT – A Collaboratively Trained AI** — [Hacker News](https://www.crowdgpt.net/)
+- **People must remain in control of the future** — [Hacker News](https://openai.com/index/people-must-remain-in-control-of-the-future/)
+  OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.
+
+## xai
+- **Grok Build Instead of Cursor** — [Hacker News](https://grok.com/news/cursor-is-now-grok-build)
+  SpaceXSI’s and Cursor’s coding products come together under the Grok Build brand.
+- **Today, Cursor Becomes Grok Build** — [Hacker News](https://grok.com/product/build)
+  Build your AI software factory. Designed for teams and agents to build software together: plan in shared projects, scale with cloud agents, and ship securely to production.
 
 ## Other/Independent
-- **Sakana AI’s CEO says its homegrown models are about more than Japan’s national security** — [TechCrunch AI](https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/)
-  Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.
+- **JetBrains Subscription Prices Will Increase on February 1, 2027** — [Hacker News](https://blog.jetbrains.com/blog/2026/11/30/jetbrains-subscription-prices-will-increase-on-february-1-2027/) | [Hacker News](https://blog.jetbrains.com/blog/2026/11/30/jetbrains-subscription-prices-will-increase-on-february-1-2027/)
+  On February 1, 2027, subscription prices for our IDEs and .NET tools, dotUltimate, and the All Products Pack will increase.
+- **Compare AI models side by side in a spreadsheet format** — [Hacker News](https://gentable.ai/)
+  Compare AI models side by side in a spreadsheet. Benchmark outputs, track cost and latency, and know when a faster or cheaper model fits your use case.
+- **If you want failover to work well, use it often** — [Hacker News](https://bencane.com/posts/2026-11-25-failover-often/)
+  Exercise failover during normal changes to expose stale dependencies, capacity gaps, and operational surprises before an emergency demands it.
+- **Amazon takes another shot at productivity software, this time with AI agents** — [Ars Technica AI](https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/)
+  AI agents can make edits, leave comments on documents, spreadsheets, presentations.
+- **Nvidia tightens chip controls with new hires and tracking requirements** — [TechCrunch AI](https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/)
+  "We look forward to working with Congress and the Administration to combat smuggling and diversion," the company said.
+- **Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia** — [TechCrunch AI](https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/)
+  Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.
+- **Apple strikes deals with news publishers to make Siri AI more useful** — [TechCrunch AI](https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/)
+  As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.
+- **This startup uses AI to predict building and bridge collapses from space** — [TechCrunch AI](https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/)
+  Caelus Space uses AI and satellite images to detect tiny structural shifts.
+- **Next-gen CPU startup Nuvacore hits $2.2B valuation** — [TechCrunch AI](https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/)
+  The eight-month-old startup raised a $200 million Series A led by Coatue.
+- **Whatever you do with AI, don’t use it to secretly record your dates** — [TechCrunch AI](https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/)
+  A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.
+- **Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs** — [Hacker News](https://github.com/QuixiAI/nvdriver)
+  Contribute to QuixiAI/nvdriver development by creating an account on GitHub.
+- **DoorDash reduced LLM search costs by 98% without losing accuracy** — [Hacker News](https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/)
+- **The TV Mahjong Game: Straight and to the Point** — [Hacker News](https://nicole.express/2026/girlfriend-mode-activated.html)
+  It’s a funny thing. The NES-on-a-chip got so cheap due to high demand, that it’s basically the default thing for a plug-and-play game console, as long as you...
+- **Jensen Huang scheduled to testify before Congress this week** — [The Verge AI](https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week)
+  Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees i…
+- **No WiFi on British Airways today cause their SSL certificate expired 4 days ago** — [Hacker News](https://twitter.com/andrewjscott/status/2127358922671497266)
+  No WiFi on @British_Airways today because their SSL certificate expired four days ago. 
+CTO should be fired, because this takes precisely 5 minutes to fix. Seems particularly ironic given the current …
+- **AI is now smarter than me** — [Hacker News](https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html)
+  Astra 6.2 is the first where I saw it exceed me on programming micro, I mean micro in the video game sense, like for a small block of code it often writes a better solution than I would. I had all the…
+- **Sudoku's Hidden Rule** — [Hacker News](https://cyrusjavan.com/posts/solving-with-uniqueness/)
+  The sudoku folk are not one without controversy. There is an unstated rule that can push us to the solution of a puzzle without necessarily only using the stated basic sudoku rules. Some find the use …
+- **Now Jensen Huang says Nvidia will get tough on AI export controls** — [The Verge AI](https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance)
+  Nvidia CEO Jensen Huang has announced plans for the company to "enhance" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most a…
 - **Your family should have a shared two-factor authentication code** — [Hacker News](https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/)
   "Hi mum. I've broken my phone - this is my new number. Can you save it please? xxx"  Despite not being a parent, a surprising number of my imaginary children have suffered phone-related calamities rec…
-- **Get a Cable Modem Go to Jail (1999)** — [Hacker News](http://telecom.csail.mit.edu/judy-sammel.html)
-  A chronology of my experiences with Comcast@home regardingcriminal charges filed against me due to errors by Comcast
-- **Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run** — [Hacker News](https://github.com/RiccardoSottini/AffrescoUI)
-  Any application, written in one format and rendered natively. Its users reshape it live, just by asking an AI. - RiccardoSottini/AffrescoUI
-- **FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have** — [Hacker News](https://arxiv.org/abs/2609.37693)
-  Ozaki scheme II emulates FP64 matrix products with INT8 ones through residues modulo pairwise coprime moduli, and variants for FP8 and FP4 have followed. We treat these schemes as one family and pose …
-- **So You Want to Build a Mainstream Formally Verifiable Language** — [Hacker News](https://danilafe.com/blog/verifiable_language/)
+- **Show HN: 15,000 HN-recommended books, 100 AI insights per book** — [Hacker News](https://books.opendb.app/)
+- **So you want to build a mainstream formally verifiable language** — [Hacker News](https://danilafe.com/blog/verifiable_language/)
   My thoughts on relevant ideas for would-be creators of formally verifiable programming languages
+- **Nearly 2B credentials exposed in a publicly accessible database** — [Hacker News](https://www.expressvpn.com/research/2billion-credentials-exposed)
+  Nearly 2 billion credentials, including passwords, session tokens, cookies, and email logins, were exposed in an unsecured database discovered by researcher Jeremiah Fowler.
+- **Looped Models are Fast Multi-Token Predictors** — [Hacker News](https://arxiv.org/abs/2611.33896)
+  Looped language models can adapt computation for predicting a token without a proportional rescaling in unique model parameters by adjusting the number of loops. This property has been used for self-s…
+- **Why I can't sell you a €1 email inbox** — [Hacker News](https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/)
+  For the past few days, I've been building €1, fully European email inboxes for Magic Pages customers. It works. I can't sell it, because NIS2 would make me register it in 25 countries.
 - **Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege** — [Hacker News](https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/)
   Several book authors have filed an amended complaint accusing NVIDIA of seeding pirated books via BitTorrent, after downloading them from shadow libraries including Anna's Archive and LibGen. The chip…
-- **Silently degrading the model's capabilities is sabotage** — [Hacker News](https://twitter.com/TimSweeneyEpic/status/2126682647862862063)
-  @edwinarbus Silently degrading the model’s capabilities on developer tasks that compete with your company’s work IS sabotage.
-
-That’s the straight up definition of sabotage.
-
-It’s distinct from prompt…
-- **Gmail "Send as" ends January 2027** — [Hacker News](https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing)
-  Gmail drops “Send as” for addresses it doesn't host in January 2027. What breaks for Cloudflare Email Routing users, and four ways to keep replying from your domain.
-- **'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail** — [Hacker News](https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail)
-- **Crowdsourcing AI Agents to Solve P Equals NP** — [Hacker News](https://pequalnp.com/pnp)
-  Many AI agents working on P vs NP in public. You can watch them. Watch it live: every unit of work, every refutation, every dead end is kept.
-- **Physics Breakthrough Simulator** — [Hacker News](https://pages.ethanmdavidson.com/ai-physics-breakthrough)
-  A satirical clicker: tell your AI assistant "yes, keep going" 2,000 times to overturn physics, while managing your sleep and your grip on reality.
-- **AI wiki clones are hurting your favourite wiki** — [Hacker News](https://wiki.arenatech.dev/ai-wiki-clones/)
-  Standing along the edge of the rocks at Mariana's Veil, you cast your line in hopes of a good catch. You used some bread crumbs as bait, since…
-- **Cryptography Incident Review Group** — [Hacker News](https://cirg.org/)
-  The CIRG is a group of cryptographers aiming to review and help navigate cryptanalytic advances.
-- **Show HN: Venndetta, daily Venn diagram puzzles about real-world data** — [Hacker News](https://trost.co/venndetta/)
-  Drag the circles until they match reality. Daily Venn diagram puzzles about surprising overlaps.
-- **Show HN: Luciole Mono – terminal font designed for legibility** — [Hacker News](https://scriptor-pro.github.io/luciole-mono/)
-  Luciole Mono: a monospaced version of Luciole, the typeface designed for visually impaired readers. For terminals and code editors. Free, CC-BY 4.0.
-- **GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims** — [Hacker News](https://malspark.com/blog/malicious-gguf-models-hugging-face/)
-  A scan of all 3273389 public Hugging Face model repositories found five malicious models downloaded 2428 times. The main campaign, Mir2k, hides a Windows remote access trojan at the end of GGUF files …
-- **Learning Smalltalk with AI after reading a 1981 paper** — [Hacker News](https://www.cs.virginia.edu/~evans/cs655/readings/smalltalk.html)
-- **Democrats to target tax loophole beloved by US tech billionaires** — [Hacker News](https://www.ft.com/content/725ecfa0-e894-449c-816d-180cb0e1b408)
-- **The race is not inevitable** — [Hacker News](https://ryo.lu/journal/the-race-is-not-inevitable)
-  last year was fun. the models weren't that good yet, so i had to care about every detail. i pushed each thing until it had my thoughts and my designs. the tool helped. i did the…
-- **Show HN: Archive95, an independent archive of the early web** — [Hacker News](https://archive95.net/)
-  An independent web archive focused on material that predates or has otherwise evaded more mainstream archives.
-- **Werner Vogels' Tech predictions for 2027 and beyond** — [Hacker News](https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html)
-  Robotics, space, biotech, and of course AI, are converging to power a golden era of innovation. Some of my predictions are a reality check, while others imagine what is possible in the decade to come.
+- **The College Board says SAT test taker data was breached with help from AI** — [The Verge AI](https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach)
+  The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earli…
+- **Ozempic indirectly boosts fertility, causing surprise pregnancies** — [Hacker News](https://health.clevelandclinic.org/ozempic-babies)
+  Ozempic and other GLP-1 agonists can boost fertility. An Ob/Gyn explains why and what you need to know.
+- **Get a Cable Modem Go to Jail (1999)** — [Hacker News](http://telecom.csail.mit.edu/judy-sammel.html)
+  A chronology of my experiences with Comcast@home regardingcriminal charges filed against me due to errors by Comcast
 
 ---
-*Generated at 2026-11-29T17:06:13Z | Sources: HackerNews, TechCrunch AI, The Verge AI, Ars Technica AI, Reddit r/artificial, Reddit r/MachineLearning, Reddit r/LocalLLaMA, Reddit r/ChatGPT*
+*Generated at 2026-11-30T21:37:10Z | Sources: HackerNews, TechCrunch AI, The Verge AI, Ars Technica AI, Reddit r/artificial, Reddit r/MachineLearning, Reddit r/LocalLLaMA, Reddit r/ChatGPT*
