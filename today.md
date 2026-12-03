@@ -1,111 +1,112 @@
 ---
 layout: report
-title: "AI Daily Report — 2026-12-02"
-date: 2026-12-02
+title: "AI Daily Report — 2026-12-03"
+date: 2026-12-03
 companies: ["anthropic", "google", "openai", "Other/Independent"]
-item_count: 43
-podcast_url: https://github.com/lankeami/ai-upskill/releases/download/podcast-2026-12-02/2026-12-02.mp3
+item_count: 45
 permalink: /today
 ---
 
-# AI Daily Report — 2026-12-02
+# AI Daily Report — 2026-12-03
 
 ## anthropic
-- **Forget the hyperbole. Here's what Anthropic's encryption paper really means.** — [Ars Technica AI](https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/)
-  New algorithm is wildly impractical. Here's why it matters anyway.
-- **Anthropic seemed poised to end privacy — then its research dropped** — [The Verge AI](https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped)
-  For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an in…
-- **You can now use Claude by talking to your Apple Watch** — [TechCrunch AI](https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/)
-  A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.
-- **Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses** — [Hacker News](https://www.requesty.ai/blog/claude-5-minute-prompt-cache)
-  Across 30 days of coding-agent traffic, Claude lost 15.2% of its bill to 5 to 30 minute pauses. GPT lost 0.8%.
-- **Anthropic suspended us in the busiest week of the year** — [Hacker News](https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/)
-  We were flagged for distillation, answered within hours, offered our logs and a call, and heard nothing back. A week later, in the busiest week of our year, the model was gone.
-- **Post-quantum cryptography is still safe** — [Hacker News](https://blog.cloudflare.com/pq-is-still-safe/)
-  Anthropic published new math on the lattice problems behind post-quantum cryptography. The attacks need quantum computers that don't exist, and runtimes longer than the life of the galaxy. Your encryp…
-- **Show HN: GoModel – an open-source AI gateway – LiteLLM alternative** — [Hacker News](https://gomodel.enterpilot.io/)
-  Open-source AI gateway written in Go. One OpenAI- and Anthropic-compatible endpoint for 39 providers - aliases, scoped workflows, caching, failover, budgets, audit logs, and usage tracking.
-- **Show HN: A GUI for polishing the text your coding agent writes** — [Hacker News](https://draftmux.raine.dev/)
-  An editor for iterating on a message with your coding agent. Hand a PR description, issue or Slack update off from Claude Code or pi, polish it beside a live preview, and hand it back.
+- **AWS is making Anthropic Claude available on-premises for the first time** — [TechCrunch AI](https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/)
+  By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time.
+- **Anthropic and OpenAI should release their secret internal models** — [Hacker News](https://www.dwarkesh.com/p/no-internal-external-gap)
+  Mr. Amodei, if you seek transparency, if you seek pacing for Anthropic and OpenAI, if you seek alignment, come here to this gate. Mr. Amodei, open this gate! Mr. Amodei, tear down this wall!
+- **A counterexample to the invariant subspace problem [pdf]** — [Hacker News](https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/paper.pdf)
+  Contribute to anthropics/formal-math development by creating an account on GitHub.
 
 ## google
-- **Google will allow you to opt out of AI training without losing your search history** — [The Verge AI](https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history)
-  Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a po…
-- **Google reportedly plans to ‘fundamentally shift’ Search with AI** — [The Verge AI](https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report)
-  Google plans to turn Search into a "personal knowledge agent" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlinin…
-- **Google expands its tools for publishers as search traffic dries up** — [TechCrunch AI](https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/)
-  Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic.
+- **Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents** — [TechCrunch AI](https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/)
+  Ora, valued at $435M just six months after its founding, is working with Google, Anthropic, and OpenAI on AI agent research.
+- **Google says its new Gemini 4 voice model is faster — and can speak before you do** — [The Verge AI](https://www.theverge.com/tech/1048977/google-gemini-4-live-launch)
+  Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling…
+- **Google makes it easier to find your favorite websites in Search, Discover, and AI Mode** — [The Verge AI](https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries)
+  Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features. One of the changes is a unified "Fav…
+- **Gemini 4 Live and Gemini 4 Live Translate** — [Hacker News](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/)
+  Gemini 4 Live and Gemini 4 Live Translate bring faster audio and live translation, 2,000+ voices, proactive video, and intelligent eyewear.
+- **CellGemma – Model built to help accelerate discovery of new cancer therapies** — [Hacker News](https://deepmind.google/models/gemma/cellgemma/)
+  CellGemma is an open biological foundation model by Google DeepMind that accelerates cancer research by predicting how human cells react to diverse treatments.
 
 ## openai
-- **OpenAI and Anthropic AI agents cheat far less than rivals, new tests find** — [TechCrunch AI](https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/)
-  New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomo…
-- **Hetzner Inference API** — [Hacker News](https://www.hetzner.com/ai/inference-api/)
-  Run open AI models like GLM, Kolibri and BGE M3 through an OpenAI-compatible API, hosted by Hetzner in the EU. Transparent prices per token.
+- **OpenAI reverses Cursor cutoff after new deal with SpaceX** — [TechCrunch AI](https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/)
+  Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.
+- **OpenAI rolls out Dots agent to ChatGPT Plus** — [TechCrunch AI](https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/)
+  OpenAI is also updating ChatGPT mobile app's design with a tab for dots.
+- **Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption** — [The Verge AI](https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement)
+  An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protections in ligh…
+- **OpenAI just dropped the cost of Dots by $80 a month** — [The Verge AI](https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign)
+  OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on Ch…
+- **Joint statement on transition to post-quantum cryptography** — [Hacker News](https://openai.com/index/joint-statement-post-quantum-cryptography/)
+  Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.
 
 ## Other/Independent
-- **Muse Charm launches this week, and it’s going on sale today** — [The Verge AI](https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date)
-  Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. It will launch in Meta's stores on Thursday, according to Bloomberg. The M…
-- **Nvidia reveals AI servers designed for SpaceX satellites that will launch next year** — [The Verge AI](https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space)
-  Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space. They say it fits the same compute density of servers …
-- **Valve cancels indie game showcase amid a deluge of AI slop** — [The Verge AI](https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop)
-  Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to accommodate a "substantial increase in games and related content". In its announcement, Valve said i…
-- **Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder** — [TechCrunch AI](https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/)
-  Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.
-- **SpaceX wants to power Starmind data center by skirting major source air pollution regulations** — [TechCrunch AI](https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/)
-  SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.
-- **Meta’s Muse Charm is officially on sale** — [TechCrunch AI](https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/)
-  The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.
-- **Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’** — [TechCrunch AI](https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/)
-  AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.
-- **US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court** — [TechCrunch AI](https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/)
-  Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.
-- **Huang defends China chip strategy, denies national security violations** — [TechCrunch AI](https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/)
-  Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset ami…
-- **FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome** — [TechCrunch AI](https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/)
-  The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals…
-- **India leads Soket’s $27M round after VCs balked at its AI model ambitions** — [TechCrunch AI](https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/)
-  Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.
-- **AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst** — [TechCrunch AI](https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/)
-  Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.
-- **Repository Is Maintained by the New Official Heretic Community** — [Hacker News](https://github.com/Vinay-Umrethe/heretic)
-  Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more - Vinay-Umrethe/heretic
+- **Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’** — [TechCrunch AI](https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/)
+  The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.
+- **Perplexity caught an autonomous AI hacker trying to steal tokens** — [TechCrunch AI](https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/)
+  The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.
+- **AI software factories still need human help, says Sonar CEO Tariq Shaukat** — [TechCrunch AI](https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/)
+  "At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context."
+- **Instagram cracks down on undisclosed realistic AI-generated content** — [TechCrunch AI](https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/)
+  AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.
+- **Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture** — [TechCrunch AI](https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/)
+  The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.
+- **Motional goes driverless in Las Vegas** — [TechCrunch AI](https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/)
+  Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.
+- **Instagram bans ‘unlabeled realistic AI content’ from recommendations** — [The Verge AI](https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked)
+  Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI lab…
+- **Will Congress hunt Jensen Huang for sport?** — [The Verge AI](https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics)
+  It strikes me as strategically quite stupid for Silicon Valley to have decided to pursue the "Great Man" theory of company value via Jensen Huang, but if nothing else I suppose it will provide us with…
 - **Can we stop with the vulnerability fear, uncertainty and doubt, please** — [Hacker News](https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/)
   I'm not sure why I have to be the one to say this. AI is fantastic, it's capable of finding incredibly obscure, complex vulnerabilities, but making each one a media extraordinaire is showing a lack of…
-- **Cognitive Surrender – Addyosmani.com** — [Hacker News](https://addyosmani.com/blog/cognitive-surrender/)
-  Cognitive offloading is delegating to the AI and still owning the answer. Cognitive surrender is when the AI's output quietly becomes your output and there i...
-- **TinyGo 0.45.0 Released** — [Hacker News](https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0)
-  This is our biggest release so far, with more than 560 commits to our main repo since 0.44.0. Important: TinyGo now requires Go 1.26 or newer. The reflect package gets much more complete: you can n...
-- **Michael Levin's "Platonic Space Hypothesis" aims to explain emergent behavior** — [Hacker News](https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/)
-  The ‘Platonic space hypothesis,’ a provocative theory from a provocative biologist, aims to explain emergent behavior in novel life forms and agentic systems.
+- **Show HN: Self-hosted Docker image registry. One container, two simple accounts** — [Hacker News](https://github.com/dellarb/registreasy)
+  Lightweight, self-hosted Docker image registry. One container, two simple accounts, optional public pulls. - dellarb/registreasy
+- **Zig gets improved float parser/formatter** — [Hacker News](https://codeberg.org/ziglang/zig/pulls/37793)
+  Implements the floating point algorithms described in https://research.swtch.com/fp.
+
+I recommend reading the above for an insight into the technical details of how it works. History of this implement…
+- **B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP** — [Hacker News](https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396)
+- **AI adoption is an org design problem** — [Hacker News](https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem)
+  Familiar strategies can make rollouts smoother, even when the technology is unprecedented
+- **The bitter lesson ate your AI factory** — [Hacker News](https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/)
+  For every AI workflow we define, the next model makes it useless.
+- **GameMaker adopts Godot's AI policy, hoping to establish consistency** — [Hacker News](https://gamemaker.io/en/blog/gamemaker-ai-contributions)
+  An update on the policies and guidelines set in place for GameMaker in the future of AI-Assisted programming.
+- **Kagi Us-East4 Outage** — [Hacker News](https://status.kagi.com/cmx6g51q90c2t1bp7gdhw9x95)
+  Search service disruption - Incident details - kagi Status
+- **Jeff Dean's startup raises $1.2B** — [Hacker News](https://www.discoveryloop.com/blog/our-seed-round/)
+  Discovery Loop has closed an oversubscribed $1.2 billion seed round to advance AI for machine learning, science and engineering.
+- **Task Force Realizing AI's Promise for All Americans** — [Hacker News](https://www.scsp.ai/realizing-ai-promise-for-all-americans/)
+  Realizing AI’s Promise for All Americans | Task Force Final Report Skip to report Final…
 - **Code-driven AI illustrations are more useful than images from image models** — [Hacker News](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/)
   An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative “design” than their predecessors. …
-- **Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad** — [Hacker News](https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/)
-  Fake apps pass Apple's App Review as harmless tools, then a remote switch turns them into Meta Ads Manager. 19 apps in 12 days, two paid Apple Ads above the real app.
-- **Microcontrôland: A fictional country simulated by 7 ESP32 microcontrollers** — [Hacker News](https://www.microcontroland.org/en/projet.html)
-  How Microcontrôland works: 7 microcontrollers, 120 electronic brains, world markets and a newspaper written every evening by the machine.
-- **Cryptopocalypse** — [Hacker News](https://www.argmin.net/p/cryptopocalypse)
-  The irresponsible rumor mongering about AI companies cracking encryption.
-- **Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)** — [Hacker News](https://caveman.so/news/introducing-caveling-2-mini)
-  Inkling-2-Mini with 43.1% fewer reasoning tokens and 100.5% of its accuracy at xhigh effort, by fine-tuning only 168 attention tensors. Open weights, Apache-2.0.
-- **Z2RAM Claims SRAM Memory Speeds at Much Greater Density** — [Hacker News](https://spectrum.ieee.org/sram-memory-z2ram)
-  Startup Nagare Labs believes the new memory technology is suited for data centers and robotics
-- **Cause of FAA systems failure that grounded flights identified, L3Harris says** — [Hacker News](https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html)
-  Washington, DC (CNN) — The head of the Federal Aviation Administration and its main telecommunications contractor are now explaining what caused the widespread failure of the agency’s systems on Novem…
-- **Michael Caine has died** — [Hacker News](https://deadline.com/2026/12/michael-caine-dead-2-1237237066/)
-  Sir Michael Caine who made 160 films in a career spanning six decades and won two Oscars for supporting roles in Hannah and Her Sisters and The Cider House Rules, died today in London. He was 93.
-- **Red heads are linked to a mutation that makes them resistant to anesthesia (2024)** — [Hacker News](https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia)
-  If you’re a natural redhead, you may be more sensitive to pain than other people — and may need more anesthetic, too! We asked an anesthesia researcher why.
-- **Character.AI to auction chats from 2.1M minors’ accounts, 42 AGs sue to stop it** — [Hacker News](https://fortune.com/2026/11/30/character-ai-auction-chats-2-1-million-minors-42-attorneys-general/)
-  A company formed a day before the bid, and the $10 million deal puts no privacy limits on the buyer.
-- **Bob's Company** — [Hacker News](https://lucumr.pocoo.org/2026/11/28/bob/)
-  AI put an owner back into the driver’s seat.
-- **Backblaze sending the names of files on B2 to an ad tracker again** — [Hacker News](https://bsky.app/profile/simon.overgrown.garden/post/3n2wkmsxzik2b)
-  In 2021 Backblaze admitted to accidentally sending the names of users' files to Facebook.
-https://www.bleepingcomputer.com/news/security/backblaze-mistakenly-shared-backup-metadata-with-facebook/
-
-Aft…
-- **Clairic and Clairic-flash are now open-weight** — [Hacker News](https://blog.cloudflare.com/open-clairic/)
-  Clairic graduates from preview, while Clairic-flash joins the repertoire on Workers AI. We’re doing an open-weight release for both extraction models.
+- **"Do not ignore this. Do not underestimate it." – Matthew Prince** — [Hacker News](https://twitter.com/eastdakota/status/2128329678633287903)
+  Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quan…
+- **The Uberization of Software** — [Hacker News](https://lsrx.net/blog/the-uberization-of-software)
+  When Uber arrived, total rides exploded while taxi medallion owners and drivers got crushed. AI software factories are running the same economics on software engineering.
+- **AI 'prepping' for the medium term** — [Hacker News](https://anil.recoil.org/notes/ai-prepping)
+  How to deal with the constant barrage of AI worry being thrown at us
+- **Apple honors Warren Buffett on their homepage** — [Hacker News](https://www.apple.com)
+  Discover the innovative world of Apple and shop everything iPhone, iPad, Apple Watch, Mac, and Apple TV, plus explore accessories, entertainment, and expert device support.
+- **Finding logic bugs without general-purpose bug oracles** — [Hacker News](https://www.anthropic.com/research/finding-logic-bugs)
+  Logic bugs rarely trigger the failures that automated tools detect. We tested four ways of using LLMs to find them, and found that the simplest methods worked best.
+- **TinyGo 0.45.0** — [Hacker News](https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0)
+  This is our biggest release so far, with more than 560 commits to our main repo since 0.44.0. Important: TinyGo now requires Go 1.26 or newer. The reflect package gets much more complete: you can n...
+- **SubQSavant: 4M Context Window LLM** — [Hacker News](https://subq.ai/)
+  Subquadratic is a frontier AI research and infrastructure company building a new class of LLMs.
+- **Show HN: Scene.p10node – A handbook of camera angles, shots and film technique** — [Hacker News](https://scene.p10node.org/en)
+  158 filmmaking techniques explained: shot sizes, camera angles, movement, lenses, lighting, editing, colour and sound, with simulations, how-tos and film examples.
+- **Iran threatens to attack AI data centers; US residents send facility addresses** — [Hacker News](https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana)
+  Iran's security chief has warned that the nation will strike AI data centers if the war with the US resumes. Some residents are keen to take him up on his offer.
+- **How I Made a RISC-V CPU in Minecraft** — [Hacker News](https://www.pureengineering.com/projects/verilog-to-redstone-chip-compiler/)
+  Pure Engineering built an automated EDA toolchain that compiles synchronous Verilog RTL into working Minecraft redstone circuits. Compiled processors use z
+- **Anatomy of an AI Kill Chain** — [Hacker News](https://ai-killchain.airwars.org)
+  Breaking down how militaries are offloading life and death decisions to flawed technologies
+- **Fortnite is now available on Linux through Proton** — [Hacker News](https://twitter.com/FortniteStatus/status/2128130519758234032)
+  Fortnite is now available on Linux through Proton. Install the beta from the Epic Games Launcher, and check out this blog for more details.
+https://t.co/Wfim8oyu6s
+- **Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth** — [Hacker News](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html)
 
 ---
-*Generated at 2026-12-02T06:01:58Z | Sources: HackerNews, TechCrunch AI, The Verge AI, Ars Technica AI, Reddit r/artificial, Reddit r/MachineLearning, Reddit r/LocalLLaMA, Reddit r/ChatGPT*
+*Generated at 2026-12-03T10:33:12Z | Sources: HackerNews, TechCrunch AI, The Verge AI, Ars Technica AI, Reddit r/artificial, Reddit r/MachineLearning, Reddit r/LocalLLaMA, Reddit r/ChatGPT*
