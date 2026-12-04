@@ -4,6 +4,7 @@ title: "AI Daily Report — 2026-12-04"
 date: 2026-12-04
 companies: ["anthropic", "google", "mistral", "openai", "Other/Independent"]
 item_count: 50
+podcast_url: https://github.com/lankeami/ai-upskill/releases/download/podcast-2026-12-04/2026-12-04.mp3
 permalink: /today
 ---
 
