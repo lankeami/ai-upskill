@@ -1,123 +1,122 @@
 ---
 layout: report
-title: "AI Daily Report — 2026-12-04"
-date: 2026-12-04
-companies: ["anthropic", "google", "mistral", "openai", "Other/Independent"]
+title: "AI Daily Report — 2026-12-05"
+date: 2026-12-05
+companies: ["anthropic", "google", "microsoft", "mistral", "openai", "Other/Independent"]
 item_count: 50
-podcast_url: https://github.com/lankeami/ai-upskill/releases/download/podcast-2026-12-04/2026-12-04.mp3
 permalink: /today
 ---
 
-# AI Daily Report — 2026-12-04
+# AI Daily Report — 2026-12-05
 
 ## anthropic
-- **The post-quantum right answers for December 2026** — [Hacker News](https://www.latacora.com/blog/post-quantum-right-answers-december-2026/)
-  In 2024, we recommended turning on post-quantum key exchange as soon as your stack supported it. If you checked back then, check again.
-The NSA advisory has everyone talking about post-quantum cryptog…
-- **Personal Finance in Claude** — [Hacker News](https://claude.com/resources/articles/introducing-personal-finance-in-claude)
-  Ask Claude about your money and get straight answers from the accounts you connect.
+- **Claude refuses to share information on Dario Amodei's wife** — [Hacker News](https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/)
+- **Measuring model capabilities for pacing the frontier** — [Hacker News](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier)
+  Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.
+- **Claude still falls for old jailbreak exploits** — [Hacker News](https://spectrum.ieee.org/anthropic-ipo-security)
+  The AI giant appears unresponsive to reports of existing vulnerabilities in its chatbot
 
 ## google
-- **Vibe-coding startups look to advertising for growth, but spam risks loom** — [TechCrunch AI](https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/)
-  Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.
-- **Google has a new game-making tool for ‘co-creation’ with AI** — [The Verge AI](https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming)
-  Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for "co-creation with AI," according to a blog post. Pillowfort powered by the Gemini 4 model family, and …
-- **Bitcoin prices plunge after warnings of AI cryptography risks** — [The Verge AI](https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security)
-  Bitcoin prices sank to a two-year low after Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare, and Oracle announced support of government guidance to migrate to post-quantum cryptography…
-- **CleanYourTV: Remove Ads and Bloat from Android TV and Google TV** — [Hacker News](https://cleanyour.tv)
-  Your TV, minus the ads. Debloat any Android TV or Google TV over Wi-Fi and swap the ad-filled home screen for a clean Apple TV-style launcher. No root, fully reversible.
-- **Am I a developer or just a good Googler? (2013)** — [Hacker News](https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler)
-  I got a very earnest and well-phrased email from a young person overseas ...
+- **How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519** — [Hacker News](https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys)
+  Probably the strongest evidence that there exists an expensive break
+of 256-bit elliptic curves arrived yesterday, Google announced that
+root and intermediate CA certificates (read: "long-lived") t...
+- **Google Play Integrity locks out alternative operating systems** — [Hacker News](https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems)
+  In 2022, Google announced the deprecation of SafetyNet Attestation API and its replacement with Play Integrity API; the former was fully turned down in January 2025.
 - **Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)** — [Hacker News](https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/)
 - **Did AI rediscover a cryptographic attack NSA had known since 2015?** — [Hacker News](https://an.dywa.ng/ecc.html)
   The NSA announced “recent discoveries that impact the security of some cryptographic systems currently in use”1, namely elliptic curve cryptography (ECC)23. This discovery is separate from the galacti…
-- **Joint statement on transition to post-quantum cryptography** — [Hacker News](https://openai.com/index/joint-statement-post-quantum-cryptography/)
-  Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.
+- **CleanYourTV: Remove Ads and Bloat from Android TV and Google TV** — [Hacker News](https://cleanyour.tv)
+  Your TV, minus the ads. Debloat any Android TV or Google TV over Wi-Fi and swap the ad-filled home screen for a clean Apple TV-style launcher. No root, fully reversible.
+
+## microsoft
+- **Ask HN: How do I reach a human being at Microsoft to fix a problem?** — [Hacker News](https://news.ycombinator.com/item?id=50773852)
 
 ## mistral
-- **Mistral Crash Dynamics, aka Crashtral** — [Hacker News](https://mistral.ai/news/mistral-crash-dynamics/)
-  Mistral Crash Dynamics, aka Crashtral, predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy.
+- **Mistral Vibe: The coding agent for chonky codebases** — [Hacker News](https://mistral.ai/products/vibe/)
+  Vibe (formerly Le Chat) is Mistral's AI chat and agent for work and code. Chat, think, search, write, code, and automate your most meaningful work.
 
 ## openai
-- **OpenAI reverses Cursor cutoff after new deal with SpaceX** — [TechCrunch AI](https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/)
-  Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.
-- **OpenAI slapped with a human rights complaint over its climate pollution** — [The Verge AI](https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate)
-  OpenAI is failing to prevent "human rights harms" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleg…
-- **LinkedIn still has a ton of AI posts** — [The Verge AI](https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase)
-  The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, rep…
-- **OpenAI Is Struggling to Raise Capital: "Air has come out of the bubble"** — [Hacker News](https://futurism.com/artificial-intelligence/openai-financial-trouble)
-  OpenAI is struggling to hit a recent fundraising target even after lowering it, as investors continue to be skeptical about its spending.
-- **Fears over OpenAI missing revenue targets prompt tech sell-off** — [Hacker News](https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off)
-  ChatGPT maker, which has struggled to increase sales since September, under pressure before potential IPO
+- **OpenAI’s annualized revenue reportedly hovers at $50B** — [TechCrunch AI](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/)
+  Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.
+- **OpenAI is restricting its independent evaluators, Apollo Research exec says** — [TechCrunch AI](https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/)
+  OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.
+- **OpenAI's matrix multiplication paper solved a harder problem in computer science** — [Hacker News](https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/)
+  An AI-generated mathematics paper published by OpenAI last week turns out to contain a solution to a much more difficult problem. The discovery suggests that nobody within OpenAI knew or noticed what …
+- **OpenAI mcpfs: MCP Filesystem Tools** — [Hacker News](https://github.com/openai/mcpfs)
+  MCP Filesystem Tools. Contribute to openai/mcpfs development by creating an account on GitHub.
+- **OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]** — [Hacker News](https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf)
+  Contribute to openai/math development by creating an account on GitHub.
+- **My OpenAI Dot made a discovery without me asking** — [Hacker News](https://echo.ls/dots-cwc/)
+  Notes on mathematics and puzzles.
 
 ## Other/Independent
+- **How to train your robot, with Odyssey CEO Oliver Cameron** — [The Verge AI](https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation)
+  We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that c…
+- **Trump is flip-flopping on Jensen Huang — or is he?** — [The Verge AI](https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth)
+  President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came…
+- **DoorDash systems were hacked using ‘automated AI tools’** — [The Verge AI](https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach)
+  DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers ac…
+- **AI video can now reframe reality, making it harder than ever to tell what’s real** — [The Verge AI](https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat)
+  AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypot…
+- **Jensen Huang does not recall** — [TechCrunch AI](https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/)
+  Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.
+- **In new SEC filing, Nvidia faults its own bosses as Huang probe continues** — [TechCrunch AI](https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/)
+  Explaining why its quarterly report is late, the company pointed to a problem with the "tone at the top."
 - **The biggest obstacle to runaway AI is paying for compute** — [TechCrunch AI](https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/)
   A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.
 - **Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate** — [TechCrunch AI](https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/)
   Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.
 - **Jensen Huang lied to Congress and should be prosecuted, Warren says** — [TechCrunch AI](https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/)
   The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.
-- **The most important indicator in AI hasn’t turned red yet** — [TechCrunch AI](https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/)
-  Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.
-- **Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling** — [TechCrunch AI](https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/)
-  Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.
-- **‘The board did not ask me to leave,’ Jensen Huang says** — [TechCrunch AI](https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/)
-  Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.
-- **Huang explains why Nvidia banned Megaspeed in June 2025** — [TechCrunch AI](https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/)
-  Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nv…
-- **Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup** — [TechCrunch AI](https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/)
-  Aikido's revenue has grown 400% in 10 months to about $100 million.
-- **Dew’s new web browser is an Arc alternative with AI agents** — [TechCrunch AI](https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/)
-  Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.
-- **Amid reorganization, Automattic buys an AI design tool for WordPress** — [TechCrunch AI](https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/)
-  Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.
-- **DoorDash systems were hacked using ‘automated AI tools’** — [The Verge AI](https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach)
-  DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers ac…
-- **AI video can now reframe reality, making it harder than ever to tell what’s real** — [The Verge AI](https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat)
-  AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypot…
-- **Silicon Valley, is this your king?** — [The Verge AI](https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress)
-  You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously compete…
-- **Rumors of the encryption AI apocalypse keep coming** — [The Verge AI](https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors)
-  The warnings have become dire. "Do not ignore this. Do not underestimate it," Cloudflare CEO Matthew Prince wrote on X. "hearing … it's probably over for [Bitcoin]," read a popular X post. More advanc…
-- **My AI shopping agent failed me on Black Friday** — [The Verge AI](https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test)
-  Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promis…
-- **Amazon bans AI toys that taught kids about bondage and finding knives** — [The Verge AI](https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns)
-  Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for interacting with children. The retail giant says sellers of …
-- **Rex is now available to everyone** — [Hacker News](https://www.superlogical.com/updates/rex-available-to-everyone)
-  We're opening Rex up to everyone and removing the waitlist. No invite or account needed.
+- **I just heard from a reliable source that ECC P-256 was broken** — [Hacker News](https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html)
+  The NSA just published a press release—”NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems”: Frontier SI companies have engaged with the U.S. government…
+- **Rust (game) is being rewritten in C#** — [Hacker News](https://rust.facepunch.com/news/skin-deep#RustEngine)
+  This month's update brings celebrations for Rust's 13th birthday, as well as Tattoos, Improved Rain, a Tech Tree Reshuffle, Rust Premium, Twitch Rivals, and many bug fixes, optimisations, and quality …
+- **Darling: Steam, WebKit and the Road to Mac OS 9** — [Hacker News](https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/)
+  We've made some very nice progress since the last post. Steam now runs under Darling, and so do VLC, Cuphead and Age of Empires II. Our support for Carbon-era applications is growing quickly, Darling …
 - **Wax: A User-Friendly Syntax for WebAssembly** — [Hacker News](https://tarides.com/blog/2026-11-26-wax/)
   Wax is a Rust-like syntax for WebAssembly, with an OCaml toolchain that converts between Wax, WAT and binary Wasm in every direction.
-- **Transferring Human Thoughts into Qwen** — [Hacker News](https://ruxytrace.com/research/thought-transfer/)
-  Usually we only move internal signals between AI models. This time we trained a small adapter to map public brain recordings into Qwen, and it wrote back sentences a person only said in their head. It…
-- **Cloudflare will be fully post-quantum in 2027** — [Hacker News](https://blog.cloudflare.com/project-quantum-leap/)
-  Cloudflare spent almost a decade helping push the industry to post-quantum cryptography. Now that AI-accelerated research has made the move to post-quantum even more urgent we’ve moved our deadline to…
+- **Tailscale: Post-Quantum Cryptography** — [Hacker News](https://tailscale.com/docs/concepts/post-quantum-cryptography)
+  Explore post-quantum cryptography in relation to Tailscale.
+- **Minimax M4 Benchmarks on Artificial Analysis** — [Hacker News](https://artificialanalysis.ai/models/minimax-m4)
+  MiniMax-M4 by MiniMax scores 47 on the Intelligence Index. See how it compares with other AI models.
+- **Reinforcement Learning from Verifiable Rewards (eBook)** — [Hacker News](https://rlvrbook.com/)
+  A reference book on RLVR, or reinforcement learning from verifiable rewards: training models with checkable reward signals from math, code, proofs, tools, and agent environments.
+- **AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment** — [Hacker News](https://journals.sagepub.com/doi/10.1177/10949968261487442)
+- **Your Attention Costs $100k** — [Hacker News](https://tornikeo.com/your-attention-costs-100k/)
+  How AI startups buy viral launches on X through agencies like Doomers AI, with screenshots of the launches, Hacker News threads, and published pricing.
+- **Plain Text Accounting** — [Hacker News](https://plaintextaccounting.org/)
+- **Make Me a Million-Bench: a benchmark where AIs build companies in the real world** — [Hacker News](https://andonlabs.com/evals/mmm-bench)
+  Introducing MMM-Bench, a benchmark where AIs come up with their own business ideas and compete to make the most profit in the real world.
+- **AI Cyberattack on the Government of Canada has left defence vulnerable** — [Hacker News](https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/)
+  The primary target of the attack, which the government publicly disclosed on Monday, was an online trade portal called NEXCOL operated by Global Affairs Canada.
+- **Just know stuff. (Or, how to achieve success in a machine learning PhD)** — [Hacker News](https://kidger.site/thoughts/just-know-stuff/)
+  Introduction So I recently completed my PhD in Mathematics from the University of Oxford. (Hurrah! It was so much fun.)
+In 2-and-a-bit years I wrote 12 papers, received 4139 GitHub stars, got 3271 Twi…
+- **Drop the FFN – A Column Attention Transformer for TinyStories** — [Hacker News](https://github.com/jiaminres/drop-the-ffn)
+  A 107M TinyStories Transformer with per-token column attention in place of FFNs. Checkpoint, validation loss and perplexity vs. the official TinyStories-2Layers-33M. - jiaminres/drop-the-ffn
 - **Intellectual Debt After Generative AI** — [Hacker News](https://www.noemamag.com/intellectual-debt-after-generative-ai/)
   Who bears the cost when people and institutions stop cultivating real expertise?
-- **Plain Text Accounting** — [Hacker News](https://plaintextaccounting.org/)
-- **I quit big tech to build with AI** — [Hacker News](https://drawsolve.com/blog/building-with-ai)
-  I Quit My Big Tech Job to Build with AI. Here's What I Learned.
-- **MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model** — [Hacker News](https://github.com/MiniMax-AI/MiniMax-M4)
-  Contribute to MiniMax-AI/MiniMax-M4 development by creating an account on GitHub.
-- **Post-quantum key exchange in Tailscale v1.106** — [Hacker News](https://tailscale.com/blog/pqc-key-exchange)
-  Tailscale 1.106 adds post-quantum key exchange to protect against “harvest now, decrypt later” attacks.
-- **Prelude 9B open European model** — [Hacker News](https://openeurollm.eu/blog/prelude-announcement)
-  We're proud to announce Prelude 9B, the first official model from the OpenEuroLLM consortium.
-- **How to hard-fork to save most funds in a quantum emergency (2024)** — [Hacker News](https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901)
-  Suppose that it is announced tomorrow that quantum computers are available, and bad actors already have access to them and are able to use them to steal users’ funds. Preventing such a scenario is the…
-- **Fingerprinting Chess Players by Their Move Timings** — [Hacker News](https://healeycodes.com/fingerprinting-chess-players-by-their-move-timings)
-  Training a small model to recognize chess players by how long they think.
-- **Bayer's 'Feed a Bee' campaign was used to fight bee protections** — [Hacker News](https://www.grilled.media/feed-a-bee/)
-  Consultants hired by the pesticide giant boasted of plans to "own the conversation online," documents reveal
-- **Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs** — [Hacker News](https://github.com/giovantenne/nixorium)
-  Manages a multi-PC NixOS lab, optimized for network installation (Netboot) with no internet access and a master PC acting as the local controller. - giovantenne/nixorium
+- **EmuStudio 0.50 – write and debug code on vintage computers** — [Hacker News](https://www.emustudio.net/)
+  Write, run, and debug programs on vintage and teaching computers with emuStudio. Run an Intel 8080 Hello world! program on a MITS Altair 8800.
+- **Tinybrowser: A browser running directly in the browser** — [Hacker News](https://tinybrowser.ericc.ch/)
+  A headless web browser for AI agents and automated tools in a single ~19 MB Rust binary.
+- **AI data centers are paying up to 20x more than homebuilders for land** — [Hacker News](https://www.fastcompany.com/91653501/homebuilders-land-ai-data-centers-are-paying-more-says-acres-com-ceo)
+- **C64 3D first person game written in assembly by an LLM** — [Hacker News](https://github.com/needlestack/lest-c64)
+  LEST: a first-person 3D game for the Commodore 64 (pre-release) - needlestack/lest-c64
 - **An OS with no threads: The Actor Model** — [Hacker News](https://www.timdbg.com/posts/dbgos-actor-model/)
   If you read my last post, you know that I’m making my own OS, DbgOS. If you haven’t read that, the short version is that I’m making an OS from scratch in Rust so I can try different ideas in OS design…
-- **Avoiding embarrassment is getting expensive** — [Hacker News](https://tornikeo.com/avoiding-embarrassment/)
-  Intellectual work was mostly a way to avoid embarrassment. With AI changing the value of brainpower, that's starting to look like a bad trade.
-- **How far behind are open-weight models?** — [Hacker News](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html)
-  A comparison of open-weight and proprietary LLMs from 2024 to 2026, measuring in days how long it took open-weight models to reach earlier frontier scores.
-- **Certificate Transparency Search: All CT Logs, Free JSON API** — [Hacker News](https://ctlogs.dev/)
-  Search billions of TLS certificates from every public Certificate Transparency log — by domain, organization, serial or SHA-256. Free JSON API.
+- **Tiling the Plane with Pentagons** — [Hacker News](https://plus.maths.org/trouble-five)
+  Squares do it, triangles do it, even hexagons do it — but pentagons don't. They just won't fit together to tile a flat surface. So are there any tilings based on fiveness? Craig Kaplan takes us throug…
+- **My second-hand 5G router came with a Tailscale backdoor named after me** — [Hacker News](https://blog.euhe.eu/posts/second-hand-router-backdoor/)
+  I bought a Telstra 5G Modem 2 on Bazoš. It arrived logged in to a stranger's Tailscale network as an exit node with access to my LAN, renamed with my surname the day I first asked about it. And that w…
+- **Silence at NIST, Panic on X: Who Gets to Tell Us Our Encryption Is Broken?** — [Hacker News](https://soghoian.net/blog/silence-at-nist-panic-on-x/)
+  The U.S. government says AI labs have found weaknesses in some of the encryption we all rely on, but it won't say which ones, and the experts who could explain are staying quiet.
+- **Soldiers of Misfortune: The Drawings of Urs Graf the Elder** — [Hacker News](https://publicdomainreview.org/essay/soldiers-of-misfortune/)
+  A mercenary and miscreant, the Swiss Renaissance artist Urs Graf lived the violence and vice he summoned on his drafting table. Miya Tokumitsu introduces us to his astonishing drawings of soldiers and…
+- **Open Source Volumetric Capture** — [Hacker News](https://ritmps.github.io/chumps/)
+  An Open Source Volumetric Capture System for Production Applications. Developed by Aidan Montag and Flip Phillips.
 
 ---
-*Generated at 2026-12-04T17:17:30Z | Sources: HackerNews, TechCrunch AI, The Verge AI, Ars Technica AI, Reddit r/artificial, Reddit r/MachineLearning, Reddit r/LocalLLaMA, Reddit r/ChatGPT*
+*Generated at 2026-12-05T17:25:00Z | Sources: HackerNews, TechCrunch AI, The Verge AI, Ars Technica AI, Reddit r/artificial, Reddit r/MachineLearning, Reddit r/LocalLLaMA, Reddit r/ChatGPT*
