@@ -1,102 +1,119 @@
 ---
 layout: report
-title: "AI Daily Report — 2026-12-15"
-date: 2026-12-15
+title: "AI Daily Report — 2026-12-16"
+date: 2026-12-16
 companies: ["anthropic", "google", "meta", "microsoft", "openai", "Other/Independent"]
-item_count: 41
-podcast_url: https://github.com/lankeami/ai-upskill/releases/download/podcast-2026-12-15/2026-12-15.mp3
+item_count: 46
 permalink: /today
 ---
 
-# AI Daily Report — 2026-12-15
+# AI Daily Report — 2026-12-16
 
 ## anthropic
+- **Claude now lets you create widgets on iOS and Android** — [TechCrunch AI](https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/)
+  The company says users can simply describe the widget to Claude, and it'll put one together for you.
 - **Verification of the Alpöge–Anonymous–Claude Lean Proofs** — [Hacker News](https://math.mit.edu/~drew/alpoge-anon-claude/index.html)
-- **AI Wealth Is Transforming Philanthropy** — [Hacker News](https://www.newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy)
-  Nonprofits are banking on a historic influx of billions of dollars. A growing number of organizations are courting effective altruists and Anthropic employees.
-- **Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg** — [Hacker News](https://github.com/gnawbit/tabretake)
-  Create repeatable web app demos, README GIFs and 9:16 videos from editable JSON steps or existing screen recordings. Local CLI and Agent Skill for Claude Code, Codex and Cursor. - gnawbit/tabretake
+- **Nine months and $5k on Claude: it kept saying 'done' when nothing worked** — [Hacker News](https://medium.com/@m8teuk/nine-months-thousands-of-dollars-and-nothing-that-works-my-experience-building-a-business-with-29de446d7f94)
 
 ## google
-- **Google’s new Gemini agent takes on Muse and Instinct** — [TechCrunch AI](https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/) | [Hacker News](https://gemini.google/overview/agent/)
-  Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.
-- **Gemini AI is getting a Muse-like agentic makeover** — [The Verge AI](https://www.theverge.com/tech/1055733/google-gemini-ai-agent)
-  Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI age…
-- **Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log** — [Hacker News](https://github.com/google-antigravity/antigravity-cli/issues/1641)
-  Version: Antigravity CLI 1.5.11, Linux x86_64, model Orchestrator (Carbon). What happens A run_command step went to the background (WaitMsBeforeAsync 5000) and never ended: a test runner that redra...
-- **Google suspends work with AI data labeling startup Mercor** — [Hacker News](https://www.forbes.com/sites/rashishrivastava/2026/12/11/google-pauses-work-with-ai-data-labeler-mercor/)
+- **Gemini’s computer use is now free on Mac** — [The Verge AI](https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free)
+  Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live pre…
+- **The New York Times reaches AI licensing deal with Google** — [The Verge AI](https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal)
+  The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well…
+- **Google’s Lyria 4 lays out a song’s structure before generating it** — [The Verge AI](https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music)
+  Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including "sections from intro and build-up to verse, chorus, bridge, and outro, alongsid…
+- **Gemini Decision 2** — [Hacker News](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/)
+  Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long-context, multimodal, and routing tasks.
 
 ## meta
-- **Publishers say Meta planned book-scanning operation to train AI on millions of titles** — [The Verge AI](https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning)
-  Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process…
+- **Show HN: DeskDive – 16 MB Rust open-source alternative to OpenAI Skydive** — [Hacker News](https://github.com/lymvista/DeskDive)
+  Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP. - lymvista/DeskDive
 
 ## microsoft
-- **Service Degradation on Microsoft 365** — [Hacker News](https://status.cloud.microsoft/#2026-12-14)
-- **Microsoft says "Windows runs on WinUI" and shows off Apple's apps** — [Hacker News](https://www.windowslatest.com/2026/12/14/microsoft-says-windows-runs-on-winui-and-shows-off-apples-native-apps-but-its-own-outlook-teams-and-weather-apps-are-still-web-based/)
-  Microsoft's new WinUI promo stars Apple Music and Apple TV, but its own Outlook, Teams, Weather and Copilot apps are still built on web tech.
+- **Muse AI now has a Windows app** — [The Verge AI](https://www.theverge.com/games/1056824/meta-muse-windows-app)
+  Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the w…
+- **Former Microsoft exec Joe Belfiore is back with a new AI app** — [The Verge AI](https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch)
+  There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Bel…
+- **Microsoft rewrote Xbox app in Rust, 60% faster startup and 70% less memory** — [Hacker News](https://labs.xbox.com/xbox-pc-app/)
+  The XBOX PC app, rewritten in Rust and available for XBOX Insiders to try today. Up to 60% faster to load and up to 70% less memory.
 
 ## openai
-- **OpenAI claims ChatGPT will use your computer faster than you can with Skydive** — [The Verge AI](https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use) | [Hacker News](https://openai.com/index/meet-skydive/)
-  OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done "in a fraction of the time it would take a human." It's calling the speed…
-- **OpenAI’s Skydive offers high-speed voice-controlled computer use** — [TechCrunch AI](https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/)
-  Skydive allows you to control your computer by speaking to OpenAI's models directly.
+- **Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation** — [TechCrunch AI](https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/)
+  Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.
+- **AI was cheap until we couldn't work without it** — [Hacker News](https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/)
+  Four years after ChatGPT arrived as a free research preview, OpenAI has introduced a computer assistant that could consume $18 to $20 in purchased credits
+- **The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB** — [Hacker News](https://jo3-l.dev/posts/chonky-sdk/)
+  A rant about software engineering, plus some details about Go dead-code elimination
+- **Beal's Conjecture Solved [pdf]** — [Hacker News](https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf)
+  Contribute to openai/math development by creating an account on GitHub.
 - **GPT-6.3 Astra is a beast at video creation and 3D modeling** — [Hacker News](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/)
   It’s only been generally available for about 48 hours, but it’s quickly becoming apparent that one of the most impressive capabilities of OpenAI’s new GPT-6.3 Astra is its talent for …
-- **I got hacked and now treat local security with more care** — [Hacker News](https://mrlokans.work/posts/towards-a-more-secure-local-environment/)
-  My OpenAI key was stolen from the local machine and I had to harden my local environment.
+- **ChatGPT: Chat, Work and Codex now share usage limits** — [Hacker News](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)
+  Review the latest updates and release notes for ChatGPT.
 
 ## Other/Independent
-- **Apple’s iOS 27.3 update expands Siri AI** — [The Verge AI](https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability)
-  Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since…
-- **Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri** — [The Verge AI](https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview)
-  If you ask John Ternus, Apple isn't "passive" on AI - it just doesn't want to "ship technology for technology's sake." Apple's sluggish roll-out of its AI features was one of the biggest problems faci…
-- **Stack Overflow’s boss insists it isn’t dying** — [The Verge AI](https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex)
-  Today, I’m talking with Stack Overflow CEO Prashanth Chandrasekar. It’s Prasanth’s third time on the show, and it’s fair to say our conversations about what Stack Overflow is and who it’s for have bee…
-- **Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out** — [TechCrunch AI](https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/)
+- **AI is getting smarter — and better at hiding what it’s up to** — [The Verge AI](https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research)
+  Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found t…
+- **Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping** — [The Verge AI](https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots)
+  The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past y…
+- **Public’s new trading platform is built around AI** — [The Verge AI](https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform)
+  The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up …
+- **In 2026, AI entertainment was still too sloppy for its own good** — [The Verge AI](https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky)
+  Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studio…
+- **Fujifilm issues warning as vibe-coded firmware goes viral** — [The Verge AI](https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software)
+  Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, …
+- **Allstate finally admits massive tech outage was caused by AI-driven cyberattacks** — [TechCrunch AI](https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/)
+  The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.
+- **Nvidia is latest to challenge Jev with its first open weight decision model** — [TechCrunch AI](https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/)
+  While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.
+- **A new kind of cyberattack is targeting coding agents** — [TechCrunch AI](https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/)
+  The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.
+- **Will a cuter robot get physical AI into homes faster?** — [TechCrunch AI](https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/)
+  Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.
+- **AI agents are running into a busywork problem** — [TechCrunch AI](https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/)
+  AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.
+- **Nvidia reportedly pauses AI chip shipments to China** — [TechCrunch AI](https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/)
+  Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.
+- **Freebuff raises $15M as it bets ads can pay for free AI tools** — [TechCrunch AI](https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/)
+  The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.
+- **UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct** — [TechCrunch AI](https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/)
+  CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.
+- **Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out** — [TechCrunch AI](https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/)
   Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.
-- **Perplexity raises at $35B valuation with participation from Nvidia** — [TechCrunch AI](https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/)
-  Perplexity's pivot to enterprise AI is working.
-- **Apple says Siri Recap and Live Rewind won’t ship with its latest software update** — [TechCrunch AI](https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/)
-  Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.
-- **Kara raises $8.2M to cool AI chips with lab-grown diamonds** — [TechCrunch AI](https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/)
-  Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.
-- **The tech industry is discarding fifty years of software engineering wisdom** — [Hacker News](https://slissner.com/posts/has-the-tech-industry-just-gone-mad/)
-  Just because LLMs make it possible, the tech industry is discarding fifty years of software engineering wisdom. AI makes the mechanical work cheap, but chasing speed over quality only builds tech debt…
-- **I cut GTA Online loading times by 70% (2021)** — [Hacker News](https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/)
-  GTA Online. Infamous for its slow loading times. Having picked up the game again to finish some of the newer heists I was shocked (/s) to discover that it still loads just as slow as the day it was re
-- **LLM Memory Calculator** — [Hacker News](https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/)
-  Estimate LLM weight and KV-cache memory and find the highest-scoring models within your GPU budget using Artificial Analysis scores.
-- **Wait till AI turns its attention to papers in the humanities and social sciences** — [Hacker News](https://twitter.com/paulg/status/2132515722815316160)
-  Uncovering bogus science papers is just the beginning. Wait till AI turns its attention to papers in the humanities and social sciences. The only thing that has protected them so far is that no one re…
+- **Statement on Blacklight Findings** — [Hacker News](https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/)
+  December 12, 2026: I am very concerned about the data abnormalities found in one of our papers in electron microscopy particle size distributions and confocal imaging fluorescence intensity data. We a…
+- **Lyria 4: Evolving music generation into co-production** — [Hacker News](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/)
+  Lyria 4, our best music model yet, brings deep musical understanding, studio-grade sound, and targeted editing to music AI.
+- **Privacy and Security Notice: Health100 Personal Health Records Privacy Policy** — [Hacker News](https://www.health100.com/phr_privacy_policy)
+  Health100 is a health app and web platform connecting health records, prescriptions, appointments and benefits with Haio, your personal AI health assistant.
+- **AI attack tools are making margin calls on tech debt** — [Hacker News](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/)
+- **Hospital closures cut patient mortality by shifting patients to better hospitals** — [Hacker News](https://www.aeaweb.org/articles?id=10.1257/aer.20231366)
+  Validating Hospital Quality Indicators and the Causal Effect of Hospital Closures by Amitabh Chandra, Maurice Dalton and Douglas O. Staiger. Published in volume 116, issue 12, pages 4635-72 of America…
+- **Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out** — [Hacker News](https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/)
+  Filling the gaps in our knowledge of the cosmos — from the origins of the universe to the mysterious dark energy pulling it apart — requires not just technological know-how and data but creativity and…
+- **Go Contributions in the LLM Era** — [Hacker News](https://go.dev/blog/llm-era)
+  Expectations of and policy for LLM-generated contributions to Go.
+- **Way faster lossless compression with LLMs** — [Hacker News](https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/)
+  Discover ilogs, an LLM-powered lossless text compressor that delivers 26x faster compression and better results for agent logs.
+- **HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering** — [Hacker News](https://arxiv.org/abs/2612.19018)
+  Large language models (LLMs) have demonstrated remarkable capabilities, but continue to exhibit structural limitations. They do not inherently learn continuously or maintain persistent memory, and the…
+- **The Xserve Raid Battery Module Has an iBook G3 Battery Inside** — [Hacker News](https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/)
+  I recently acquired an Xserve RAID through Facebook Marketplace. Along with it I got two mostly functional Intel Xserves, spare (brand new) Xserve motherboards1, spare power supplies, IDE 'Deathstar' …
 - **Brazil's Nubank will provide an MCP server for AI agents** — [Hacker News](https://nu-mcp.nubank.com.br/?lang=en)
   Conecte sua IA ao Nubank para pagar e organizar suas finanças, com a segurança e autonomia de sempre.
-- **Show HN: Grad – open-source post-training stack for developers** — [Hacker News](https://github.com/gradiated/grad)
-  Open-source post-training stack for developers. Train, evaluate and ship task-specific models. - Gradiated/grad
-- **Ant Colony Simulation** — [Hacker News](https://antcolonysimulation.com/)
-  A living ant colony, simulated in your browser: watch the ants dig a nest, forage and raise their brood.
-- **How AI is impacting Math 55 at Harvard** — [Hacker News](https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa)
 - **Haiku Activity and Contract Report, November 2026** — [Hacker News](https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026)
   This report covers hrev60317 through hrev60523.
 There was a Haiku coding sprint in Poland the first week of November; you can read all about it in PulkoMandy’s report. Since there’s no need to be redu…
-- **Tell Congress: No ID Checks for Open Models** — [Hacker News](https://osaidefense.org/campaigns/stop-the-trace-act/)
-  The TRACE Act would make people hand over personal details before downloading certain open AI models. Ask your representative to oppose it as written.
-- **Haiku OS Bans AI, Prompting Board Member Resignation [video]** — [Hacker News](https://www.youtube.com/watch?v=DwnlVmqi6Pw)
-- **Be sure to clean up your SPF records when moving hosts** — [Hacker News](https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/)
-  Got an email today from a real organization, however the email wasn’t real.
-They had previously been on a hosting platform that also let them send email. Let’s say the platform was example.com. So the…
-- **OXIL: Cold-resuming 1M-token LLM context in 24s on a 64GB M1 Max** — [Hacker News](https://github.com/zach0028/oxil/blob/main/docs/ARCHITECTURE.md)
-  Low-level Rust and custom Metal LLM/VLM inference engine for Apple Silicon. - zach0028/oxil
-- **New version of Monica, the personal CRM** — [Hacker News](https://www.monicahq.com/en/blog/open-to-everyone/)
-  No more waiting list and no invitation needed. After months of building and testing with our first users, anyone can now create a Monica account.
-- **Recalculating How We Use WebAssembly** — [Hacker News](https://sarah.dev/blog/recalculating-how-we-use-webassembly/)
-  Everyone should be recalculating how they use WebAssembly.  AI has changed things: it absorbs a lot of the toolchain and FFI/binding friction that kept teams aw...
-- **Cloudflare Announces $8.6B Agreement with Leading AI Company** — [Hacker News](https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/)
-  Cloudflare today announced it is entering a seven-year agreement for more than $8.6 billion with a leading U.S.-based AI company. The deal consists of a $7.9 billion contract for CPU compute infrastru…
-- **Rails-formal: TLA+ models of concurrent designs in Ruby on Rails** — [Hacker News](https://github.com/rafaelfranca/rails-formal)
-  Formal models of concurrent designs in Ruby on Rails, checked with TLA+ - rafaelfranca/rails-formal
-- **Ask HN: How do you deal with AI anxiety?** — [Hacker News](https://news.ycombinator.com/item?id=50890747)
-- **Radio ga ga replaces screens with analog dials and e-ink display for AI audio** — [Hacker News](https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/)
-- **The Central Nervous System Minefield and AI Drug Development** — [Hacker News](https://www.science.org/content/blog-post/central-nervous-system-minefield)
+- **Constant-Time Dynamic Dictionaries Need Randomness** — [Hacker News](https://arxiv.org/abs/2612.15100)
+  Can we derandomize hash tables? For a fixed set of keys, such a deterministic structure exists, by a classical theorem of Fredman, Komlós and Szemerédi. Whether one exists for a dynamic dictionary is …
+- **SpaceX wins vote for controversial $50B, 6GW Colossus 3 AZ datacenter** — [Hacker News](https://www.tomshardware.com/tech-industry/data-centers/spacex-wins-vote-for-controversial-usd50-billion-6-gigawatt-colossus-3-ai-data-center-in-arizona-despite-huge-public-opposition-residents-boo-approval-after-nearly-10-hour-hearing-which-saw-concerns-raised-over-water-power-and-wildlife)
+  A zoning commission in Arizona has given SpaceX approval to use land to build a new six-gigawatt AI data center, despite huge public opposition to the move in a near-10 hour public meeting.
+- **Spanish court has ordered Proton to comply with LaLiga's request and block sites** — [Hacker News](https://twitter.com/ProtonVPN/status/2132843995231666445)
+  UPDATE:
+
+A Spanish court has now ordered Proton to comply with LaLiga's request and block all of the entries requested by them.
+
+The court admits that "these lists may contain errors", and ordered us …
 
 ---
-*Generated at 2026-12-15T05:31:38Z | Sources: HackerNews, TechCrunch AI, The Verge AI, Ars Technica AI, Reddit r/artificial, Reddit r/MachineLearning, Reddit r/LocalLLaMA, Reddit r/ChatGPT*
+*Generated at 2026-12-16T03:52:21Z | Sources: HackerNews, TechCrunch AI, The Verge AI, Ars Technica AI, Reddit r/artificial, Reddit r/MachineLearning, Reddit r/LocalLLaMA, Reddit r/ChatGPT*
