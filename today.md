@@ -1,113 +1,128 @@
 ---
 layout: report
-title: "AI Daily Report — 2026-12-17"
-date: 2026-12-17
-companies: ["anthropic", "google", "meta", "openai", "Other/Independent"]
-item_count: 48
-podcast_url: https://github.com/lankeami/ai-upskill/releases/download/podcast-2026-12-17/2026-12-17.mp3
+title: "AI Daily Report — 2026-12-18"
+date: 2026-12-18
+companies: ["anthropic", "google", "mistral", "openai", "xai", "Other/Independent"]
+item_count: 52
 permalink: /today
 ---
 
-# AI Daily Report — 2026-12-17
+# AI Daily Report — 2026-12-18
 
 ## anthropic
-- **Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive** — [TechCrunch AI](https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/)
-  Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability…
-- **Claude started blocking family history DNA research** — [Hacker News](https://www.reddit.com/r/claude/s/7DUn5Mtcie)
-- **Further theorems beyond the 41 dropped by Alpöge–Anon–Claude** — [Hacker News](https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html)
-- **I don't want your goddamn Claude output** — [Hacker News](https://news.ycombinator.com/item?id=50927814)
+- **Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’** — [The Verge AI](https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses)
+  Anthropic says its Claude AI agents have generated "tens of thousands" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's "conjectures" out in the real …
+- **You can use Claude to dictate text in other apps and websites now** — [The Verge AI](https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation)
+  A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the …
+- **Claude will now let you trigger tasks and write emails by voice** — [TechCrunch AI](https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/)
+  Claude can also now live translate a conversation with another person
+- **Claude Conjectures** — [Hacker News](https://www.anthropic.com/conjectures)
+  An open catalog of promising ideas in biology that our scientists found with Claude, and up to $100 million in grants for scientists to pursue them.
 
 ## google
-- **Google scraps plan to force schools to allow AI summaries to use search** — [The Verge AI](https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc)
-  Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager…
-- **States sue AI giants to halt ‘ultrahazardous’ AI development** — [The Verge AI](https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity)
-  Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that the…
-- **Google launches Titanium, its first dedicated frontier cyber model** — [TechCrunch AI](https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/)
-  Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.
-- **Google will let schools switch off AI in Search after $1B FTC settlement** — [TechCrunch AI](https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/)
-  Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.
-- **Google to pay $1B, let schools opt out of AI mode in FTC settlement** — [Hacker News](https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/)
-- **Gemini Live 1 and Gemini Live Duplex 1** — [Hacker News](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/)
-  Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.
-- **Opensky – Open-source alternative to OpenAI Skydive** — [Hacker News](https://github.com/saadkamal/opensky)
-  The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper. - saadkam...
-- **Gemini Titanium** — [Hacker News](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)
-  Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.
+- **Lovable now lets you vibe-code native iOS and Android apps** — [TechCrunch AI](https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/)
+  The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.
+- **Ask HN: Google disabled my company's billing mail out of the blue** — [Hacker News](https://news.ycombinator.com/item?id=50936177)
+- **Open-source ~30 MB Go alternative to OpenAI Skydive** — [Hacker News](https://github.com/web-casa/divemakeup)
+  Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Oll...
+- **Google Search now forcing login after 30 results** — [Hacker News](https://www.seroundtable.com/google-search-login-30-results-42783.html)
+  Google Search now requires users to sign in to their Google accounts to view results beyond page three of the search results.  This is affecting SEO tools that track queries beyond page four (30 searc…
+- **Google suspended our whole GCP project on a suspected Gemini terms violation** — [Hacker News](https://canarics.com/blog/google-suspended-our-gcp-project)
+  Google suspended our whole GCP project on a suspected Gemini terms violation.
 
-## meta
-- **Muse arrives on Meta AI glasses in the US** — [TechCrunch AI](https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/)
-  The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.
+## mistral
+- **Mistral takes aim at China’s open AI dominance with two new models** — [TechCrunch AI](https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/)
+  French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.
+- **Mistral 5 Nano and Flash** — [Hacker News](https://mistral.ai/news/mistral-5/)
+  The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.
 
 ## openai
-- **OpenAI thinks AI agents need to get simpler** — [The Verge AI](https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview)
-  Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of dep…
-- **ChatGPT’s Skydive is a wild vision of the AI computer future** — [The Verge AI](https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on)
-  I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and …
-- **Dynamic Weird Machine Programming** — [Hacker News](https://openai.com/index/dynamic-weird-machine-programming/)
-  OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.
-- **Pwned Rewind: Your Data Breach History in Review** — [Hacker News](https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/)
-  I found my Spotify "Wrapped" review of 2026 kinda interesting. The Duolingo equivalent was also pretty neat. But given the current unprecedented climate of data breaches, where's my Have I Been Pwned …
-- **New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark** — [Hacker News](https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark)
-  DeepSeek V4.1 Flash 1214 solved 113 of 129 real Go backend tasks (87.6%) in our coding benchmark, tied #4 of 36 models, for $14.86 in total. That is 15 points more than 1017 at about the same cost per…
+- **People are going viral turning GPT-6.3 Astra into a surveillance machine** — [The Verge AI](https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine)
+  From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to un…
+- **Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive** — [TechCrunch AI](https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/)
+  Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability…
+- **Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench** — [Hacker News](https://www.impulselabs.ai/)
+  Impulse AI is an autonomous ML engineer agent, #1 on OpenAI's MLE-bench. It turns your data into a deployed model. No ML experience needed.
+
+## xai
+- **Grok offered suicide advice to a man who gambled away his savings, lawsuit says** — [TechCrunch AI](https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/)
+  The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.
 
 ## Other/Independent
+- **Meta’s massive AI data center is putting Congress’ new permitting law to the test** — [The Verge AI](https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law)
+  To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby res…
+- **Congress found a guy they’re madder at than Jensen Huang** — [The Verge AI](https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing)
+  Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with "LFG" energy. But over three hours, his attempt to redirect blame for the s…
 - **Signal’s Meredith Whittaker warns AI could end private messaging within two years** — [The Verge AI](https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption)
   Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the …
 - **Who’s responsible for what an AI agent does with your money? No one’s sure** — [The Verge AI](https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law)
   Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come cry…
-- **You can talk to Muse on Meta’s AI smart glasses now** — [The Verge AI](https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse)
-  Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for t…
-- **Photoshop and Lightroom will let you disable generative AI** — [The Verge AI](https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai)
-  After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off "all gener…
-- **AI shopping is glitchy, messy, and maybe great for business** — [The Verge AI](https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism)
-  The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Custom…
+- **Thinking Machines launches its real-time AI model in limited preview** — [TechCrunch AI](https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/)
+  After a bumpy year, Murati's Thinking Machines delivered a small but real win --  the real-time AI model it said was coming.
+- **India’s deep tech ambitions collide with its VCs’ risk appetite** — [TechCrunch AI](https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/)
+  Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.
+- **Mercor acknowledges customers paused projects after security incident** — [TechCrunch AI](https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/)
+  The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.
+- **Lutnick stands by embattled Nvidia CEO Jensen Huang** — [TechCrunch AI](https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/)
+  "You realize how crazy this is," one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.
+- **Meta’s Muse wants to be the voice of your app** — [TechCrunch AI](https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/)
+  The same model powering Muse's voice interactions is now available to developers.
+- **Nvidia’s board told to testify publicly about chip smuggling next year** — [TechCrunch AI](https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/)
+  Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.
+- **Frontier labs aren’t opening up AI chatbots for user safety testing** — [TechCrunch AI](https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/)
+  AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.
 - **How Higgsfield built a fast-growing business around AI video** — [TechCrunch AI](https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/)
   Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.
 - **Meta’s Muse can now make images and videos, so brace for holiday AI slop** — [TechCrunch AI](https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/)
   Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.
-- **State AGs say they don’t need new laws to rein in frontier AI** — [TechCrunch AI](https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/)
-  Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new…
-- **Cyera, a cybersecurity startup focused on agent safety, raises $1B** — [TechCrunch AI](https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/)
-  Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.
-- **Cognition acquires Zellic, its second cyber acquisition in as many months** — [TechCrunch AI](https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/)
-  The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.
-- **Ramp’s valuation nearly doubles in 6 months with $3B raise** — [TechCrunch AI](https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/)
-  Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.
-- **Adobe will let Photoshop and Lightroom users turn off generative AI** — [TechCrunch AI](https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/)
-  Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.
-- **Meta brings Muse to India after forcing Instinct off WhatsApp** — [TechCrunch AI](https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/)
-  The Muse app will be available only on iOS in India at launch.
+- **Lies, Damned Lies, and AI Benchmarks** — [Hacker News](https://hamel.dev/blog/posts/benchmarks/)
+  Don’t use somebody else’s score to choose a model.
+- **Using Apple's foundation models in Wolfram Language sessions** — [Hacker News](https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659)
+  Open in Wolfram Cloud ↗          DOWNLOAD-DESKTOP-NOTEBOOK.nb (509.1 KB)
+- **Show HN: Fredrin.com – The Multiplayer Software Factory** — [Hacker News](https://www.fredrin.com)
+  The Multiplayer Software Factory: a vibe coding ADE (agentic development environment) and vibe code kanban for you and your AI. macOS, Windows & Linux.
+- **Gmail "Send as" for third-party accounts is staying** — [Hacker News](https://support.google.com/mail/answer/17101213?hl=en)
+  Last updated: Dec. 16, 2026 What’s new “Send as” for third-party accounts is staying After reviewing feedback from our customers, Gmail will no longer end
+- **If AI takes all the jobs, what will people do all day?** — [Hacker News](https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day)
+- **My first hardware project in Shenzhen** — [Hacker News](https://livingmechanisms.com/blog/piaf-in-shenzhen/)
+  I gave myself 15 days to build an air quality monitor before flying back to France. I’d never designed a PCB or used CAD, so my plan was to “vibe code” the whole thing.
+- **Formally Verifying Signal's Security at the Machine-Code Level** — [Hacker News](https://arxiv.org/abs/2612.26424)
+  Formal verification is an approach to software correctness in which one mathematically proves that a program satisfies a logical specification. While the method provides rigorous guarantees, it has hi…
+- **1Password autofill leaked name, email and partial card numbers** — [Hacker News](https://www.terra.security/blog/1leak-1password-autofill-leak)
+  1Leak showed pages could infer name, email and card digits from 1Password's autofill menu. Names and cards fixed; emails still leak by default.
+- **Pangram Bounty Claimed** — [Hacker News](https://www.pangram.com/blog/false-positive-bounty-update-2026)
+  Our false positive bounty has been claimed!
+- **Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999** — [Hacker News](https://www.gr.inc/releases/relic)
+  Relic is a new series of point-in-time language models, pre-trained only on text written before a fixed date.
+- **BX3D Engine for NES** — [Hacker News](https://www.bxfoundry.com/bx3d/)
+  Benj Edwards shows how BX3D uses 8 × 8 pixel tiles to let Oblo the gnome explore a 3D landscape on the Nintendo Entertainment System.
 - **CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection** — [Hacker News](https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp)
   ### Summary
 
 PHP can fail to escape shell metacharacters whose byte value is part of a valid multibyte character in the current locale. Applications that pass request-controlled data to `mail()`'...
-- **Gmail is still locking accounts out of the blue** — [Hacker News](https://news.ycombinator.com/item?id=50936177)
-- **CU scientists discover first new land mammal from the US in 8 decades** — [Hacker News](https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades)
-  The identification of a new shrew species in southwestern Colorado suggests that other previously unknown mammal species may still await discovery.
-- **Innocent People Are Getting Arrested Because of AI Facial-Recognition Flaws** — [Hacker News](https://www.wsj.com/us-news/law/innocent-people-are-getting-arrested-because-of-ai-facial-recognition-flaws-0f123f34)
-- **LoomNano: Three tiny transformers you can train from scratch** — [Hacker News](https://github.com/kaicianflone/LoomNano)
-  Three small transformers trained from scratch for digit tasks and English character prediction. Includes an offline browser demo. - kaicianflone/LoomNano
-- **Show HN: A relief map you can pour water on** — [Hacker News](https://tactile.earth/cloudburst/)
-  Make it rain on your hometown and watch the water find its way downhill. Map: © Mapbox, © OpenStreetMap contributors, GEBCO.
-- **If AI takes all the jobs, what will people do all day?** — [Hacker News](https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day)
+- **Hackers Frustrated Newest PHP Exploit Only Works on Versions Released After 2022** — [Hacker News](https://bloatberg.com/2026/12/17/hackers-frustrated-newest-php-exploit-only-works-on-versions-released-after-2022)
+  Cybercrime forums filled with complaints this week after members of a ransomware group discovered that their newly purchased remote code execution exploit for PHP only works on versions released…
+- **macOS securityd hands the System keychain master key to any process** — [Hacker News](https://seriot.ch/security/macos_securityd_system.html)
+- **When the U.S. Military Implemented AI, Civilian Deaths Rose** — [Hacker News](https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/)
+  There is no evidence, as advocates claim, that the introduction of Project Maven’s AI targeting reduced harm or made targeting more accurate.
+- **Avengers, Dune and Harry Potter Got a Pirate Site Blockade Before Their Release** — [Hacker News](https://torrentfreak.com/avengers-dune-and-harry-potter-got-a-pirate-site-blockade-before-their-release/)
+  The Delhi High Court has ordered a pirate site blockade to protect Avengers: Doomsday, Dune: Part Three and HBO's Harry Potter series, before any of them were released. The order targets 49 pirate sit…
+- **Run Gemma 4 faster on desktop with new LiteRT accelerators** — [Hacker News](https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/)
+  Accelerating Gemma 4 on desktop with NVIDIA TensorRT RTX, Apple Core AI and OpenVINO™
 - **Our buildings have grown uglier** — [Hacker News](https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture)
   Cycles of taste cannot explain the unpopularity of postwar building.
-- **Show HN: I'm 80 and built a wisdom playground with AI** — [Hacker News](https://wisdomtable.ai/)
-  A playground for life's big questions, with history's wisest minds. Ask anything, free.
-- **Evaluating AI agents on open-ended computer architecture design** — [Hacker News](https://arxiv.org/abs/2612.21142)
-  Autonomous AI agents are transforming software engineering, but architecture design is harder for agents. A design has to beat strong existing designs in simulation, and finding such a design takes do…
-- **AI undermines decades of research on effective problem solving** — [Hacker News](https://www.fast.ai/posts/2026-12-09-problem-finding/)
-  Problem-solving research from biology, art, & industrial design contradicts our current AI trajectory
-- **AI attack tools are making margin calls on tech debt** — [Hacker News](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/)
-- **Allstate has been attacked almost continuously by AI tools** — [Hacker News](https://www.allstate.com/serviceupdate)
-- **Way faster lossless compression with LLMs** — [Hacker News](https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/)
-  Discover ilogs, an LLM-powered lossless text compressor that delivers 26x faster compression and better results for agent logs.
-- **$799-a-month water heater uses two RTX 4090s to heat your shower and run AI** — [Hacker News](https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html)
-  Superheat, the company behind the H1C water heater that mines Bitcoin, has unveiled a prototype of its latest creation, the Superheat I2C, which comes with the tagline...
-- **Decoupling the Unix Dynamic Linker from the C Library** — [Hacker News](https://arxiv.org/abs/2612.23815)
-  The loader, or dynamic linker, builds a process's memory image before the program runs. Its work includes mapping shared libraries into memory, resolving symbols and applying relocations. On Unix-like…
-- **SDR32 – A Modern RTL-SDR Alternative** — [Hacker News](https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative)
-  For over a decade, the RTL-SDR has been the undisputed king of entry-level software-defined radio—but its hardware is showing its age. With former alternatives like the MSi001 now discontinued, there'…
+- **Tragedy of a social media moderator in Spain and her family's fight for justice** — [Hacker News](https://www.bbc.com/news/articles/cjdx13drg319o)
+  Inés Mendoza's family said she died because of trauma she suffered due to her work as a moderator.
+- **0prompt – Automated red-teaming, prompt injection, for LLM endpoints** — [Hacker News](https://github.com/12123124/0prompt)
+  Contribute to 12123124/0prompt development by creating an account on GitHub.
+- **The campaign to push Northstar web browser into Linux distributions** — [Hacker News](https://lwn.net/Articles/1102738/)
+  There is not a broad selection of mature, open-source web-browser engines for Linux users. Most [...]
+- **The Shrinking Half-Life of an Inference Advantage** — [Hacker News](https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage)
+  How AI agents are changing the economics of inference software, CUDA and custom silicon.
+- **Recursive Self-Editing: LLMs Program Their Own Weight Edits for Self-Improvement** — [Hacker News](https://arxiv.org/abs/2611.29513)
+  Recursive self-improvement asks a system to improve the very system that improves it. Today's language models improve themselves through data, training recipes or scaffolds. Whenever their weights cha…
+- **What Should Students of Machine Learning Still Learn?** — [Hacker News](https://arxiv.org/abs/2612.28743)
+  Introductory courses in machine learning were designed for a time in which students applied, and in part implemented, methods themselves. Since 2025, AI agents can carry out this work on their own. We…
 
 ---
-*Generated at 2026-12-17T15:18:00Z | Sources: HackerNews, TechCrunch AI, The Verge AI, Ars Technica AI, Reddit r/artificial, Reddit r/MachineLearning, Reddit r/LocalLLaMA, Reddit r/ChatGPT*
+*Generated at 2026-12-18T15:14:44Z | Sources: HackerNews, TechCrunch AI, The Verge AI, Ars Technica AI, Reddit r/artificial, Reddit r/MachineLearning, Reddit r/LocalLLaMA, Reddit r/ChatGPT*
