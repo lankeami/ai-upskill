@@ -1,66 +1,67 @@
 ---
 layout: report
-title: "AI Daily Report — 2026-12-25"
-date: 2026-12-25
-companies: ["anthropic", "google", "openai", "Other/Independent"]
-item_count: 25
+title: "AI Daily Report — 2026-12-26"
+date: 2026-12-26
+companies: ["anthropic", "google", "openai", "xai", "Other/Independent"]
+item_count: 26
 permalink: /today
 ---
 
-# AI Daily Report — 2026-12-25
+# AI Daily Report — 2026-12-26
 
 ## anthropic
-- **Popular to-do app Things now works with ChatGPT and Claude** — [TechCrunch AI](https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/)
-  Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.
+- **I Built a Ruby Compiler** — [Hacker News](https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/)
+  TL;DR: For 6 years, I, along with many contributors, worked on Natalie, an ahead-of-time Ruby compiler. Progress was slow, but fun, until Claude happened. Then I got my mojo back and set GPT-6 to the …
 - **Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?** — [Hacker News](https://news.ycombinator.com/item?id=51050528)
+- **Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails** — [Hacker News](https://twitter.com/_sholtodouglas/status/2136543791209455758)
 
 ## google
-- **US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation** — [Hacker News](https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/)
+- **How Google builds a data center supply chain AI platform with ADK and MCP** — [Hacker News](https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/)
+  How Google built a governed data center supply chain AI platform using ADK, Gemini, Spanner, BigQuery, and Remote MCP for operators and IDE builders.
 
 ## openai
-- **In defense of OpenAI’s anti-capitalist poet AI agents** — [TechCrunch AI](https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/)
-  These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.
-- **OpenAI resumes testing model that wrote poetry and held a wedding** — [The Verge AI](https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident)
-  OpenAI says it is once again testing its experimental EIM-1 model "under more restrictive conditions." The model was previously paused after OpenAI discovered that agents had internet access they were…
-- **OpenAI Codex now refuses to compose original music via MIDI, notation, and code** — [Hacker News](https://github.com/openai/codex/issues/70477)
-  What version of Codex CLI is running? codex-cli 0.179.0 What subscription do you have? Pro 100 Which model were you using? Astra-6.3 What platform is your computer? No response What terminal emulat...
+- **Bash is the only tool a coding agent needs** — [Hacker News](https://ytimesy.com/blog/bash-only)
+  I took read, write and edit away from GPT and Claude. All 240 runs passed, on up to 38% fewer input tokens. Opus 5.6 had already stopped using the edit tool.
+
+## xai
+- **Evil Attractor States in LLMs** — [Hacker News](https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms)
+  TL;DR • 
+Headline: When left to talk to another copy of themselves about whatever they wanted to, a number of the models I tested from Mistral, xAI (…
 
 ## Other/Independent
-- **Why tech made us feel insane this year** — [TechCrunch AI](https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/)
-  The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.
-- **Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul** — [The Verge AI](https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update)
-  Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a "rebirth" for the poorly received hardware. OS3 - which it calls an "agentic opera…
-- **Meta employees knew AI answers might ‘drive traffic away from publishers’** — [The Verge AI](https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes)
-  An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on…
-- **What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4** — [Hacker News](https://codewithrails.com/blog/ruby-4-1-whats-new/)
-  Ruby 4.1 changes explained with before and after code: ZJIT, per-Ractor GC, AbstractMethodError, Module#descendants, frozen Symbol#to_s, and what can break when you upgrade. Every change links to its …
-- **Coinbase Hack – $80M+ Stolen** — [Hacker News](https://crypto.news/coinbase-confirms-corporate-funds-theft/)
-  Coinbase has patched a platform vulnerability after corporate funds were stolen amid reports of $80 million in crypto withdrawals. Customer funds remain safe.
-- **Local daily drivers – Qwen 4 35B-A3B and Muse Glimmer 1.5** — [Hacker News](https://devnull.land/qwen4-glimmer-dec)
-  Miscellaneous bits and bobs from the tech world
-- **MGBA 0.11.0** — [Hacker News](https://mgba.io/2026/12/23/mgba-0.11.0/)
-  Now that it’s late 2023…wait, no…it’s…it’s really 2026? Almost 2027‽ Oh. Oh, no. This release took quite a bit longer than anyone expected, and even so a lot of stuff got delayed. That said, the relea…
-- **Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation** — [Hacker News](https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/)
+- **2026 was the year AI pace-quitting became a thing** — [TechCrunch AI](https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/)
+  Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence i…
+- **Astronauts conduct Christmas Eve spacewalk to repair ISS** — [Hacker News](https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/)
+- **Abandonment of safe medical advice by LLMs under patient resistance** — [Hacker News](https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F)
+- **The Grug Brained Developer (2022)** — [Hacker News](https://grugbrain.dev/)
+- **Ask HN: When was last time AI answered you honestly "I Don't know"** — [Hacker News](https://news.ycombinator.com/item?id=51060903)
 - **Anacron was backdoored, what now** — [Hacker News](https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/)
   Anacron got backdoored and nobody noticed for about a year. In this case the effective upstream for Anacron is also the Debian maintainer, but also the backdoor was embedded sufficiently weirdly that …
+- **Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows** — [Hacker News](https://github.com/daedlock/hyperbox)
+  Hyper fast email client for the modern human, written in Rust. Linux, macOS and Windows. - daedlock/hyperbox
+- **OpenPOL: An open project to build an AI that belongs to everyone** — [Hacker News](https://github.com/openpol-world/openpol)
+  The world's greatest AI should belong to everyone. It is being born in the open, and we start by protecting one another. - openpol-world/openpol
+- **Show HN: Rogue – Edit open-weight language models without using a refusal vector** — [Hacker News](https://github.com/italianconcerto/roguelm)
+  Refusal removal for open-weight LLMs by rotating MLP neurons - italianconcerto/roguelm
+- **Hardening Neural Networks for Space** — [Hacker News](https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/)
+  With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardwa...
+- **Lost our home in Georgia to eminent domain for a data center** — [Hacker News](https://twitter.com/Ansleysgarden/status/2135831753877016946)
+- **Dolphin Progress Release 2612** — [Hacker News](https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/)
+  As we go through this holiday season, the Dolphin Team has just the present to lift your spirits. Regardless of whether you've been naughty or nice, these improvements are available to everyone. By no…
+- **Coinbase Hack – $80M+ Stolen** — [Hacker News](https://crypto.news/coinbase-confirms-corporate-funds-theft/)
+  Coinbase has patched a platform vulnerability after corporate funds were stolen amid reports of $80 million in crypto withdrawals. Customer funds remain safe.
+- **Jev 1.16** — [Hacker News](https://typesafe.ai/blog/jev-1-16)
+  TypeSafe AI is an AI lab building machine-native intelligence infrastructure for automation, designed to make decisions within software. Try our first System One Model, Jev, in early access.
+- **860k Travellers' Data, Passport Details Exposed: South Korea's Customs System** — [Hacker News](https://www.ibtimes.sg/860000-travellers-data-passport-details-exposed-ai-powered-hack-breaches-south-koreas-customs-98079)
+  A suspected AI-powered cyberattack breached South Korea's online traveller declaration system, potentially exposing the personal data of 860,000 people.
+- **Sale of Meta smart glasses banned in Netherlands** — [Hacker News](https://www.bbc.com/news/articles/cqdrrd642v36o)
+  Meta said it would appeal, saying the decision was based on "an incorrect assessment" of its products and privacy protections.
 - **What's New in Ruby 4.1** — [Hacker News](https://nithinbekal.com/posts/ruby-4-1/)
   Nithin Bekal's blog about programming - Ruby, Rails, Vim, Elixir.
-- **A full 0-click AirDrop chain from a TLS bug** — [Hacker News](https://calif.io/research/airdrop)
-  A full 0-click AirDrop chain from a TLS bug, plus a second attack using stolen device credentials.
 - **Series of failures caused measles epidemic, killed more than 1400 in Bangladesh** — [Hacker News](https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh)
-- **Trying Nuance Audio's Glasses** — [Hacker News](https://www.bentasker.co.uk/posts/blog/general/trying-nuance-audio-glasses.html)
-  I recently bought a pair of Nuance Audio's glasses in the hopes of making it easier for me to maintain conversation in noisy location. This post details my experience as well as doing a bit of technic
-- **The IBM mainframe: How it runs and why it survives (2023)** — [Hacker News](https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/)
-  In this deep-dive explainer, we look at a big-business mainstay.
-- **The Grug Brained AI-Developer: An LLM Appendix** — [Hacker News](https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a)
-  A survivor's guide to coding when the robots are helping (badly)
-- **Windows 3.1 source code from OS/2 leaked** — [Hacker News](https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code)
-  Raw dump of a CD containing source code for the IBM OS/2 v2.x implementation of Windows 3.1.
-- **Jensen Huang says Nvidia will now be a frontier AI model company** — [Hacker News](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda)
-  In his first interview since reinstatement, Jensen Huang says Nvidia will be a frontier AI model company — and will rent, not sell, chips where questions exist.
-- **The Grug Brained Developer** — [Hacker News](https://grugbrain.dev/)
-- **Neutrino-2: Frontier 26B Reasoning in 4.8 GB** — [Hacker News](https://www.fermionresearch.com/research/neutrino-2/)
-  Neutrino-2 compresses a 26.4B looped reasoning model 11× down to 4.8 GB while keeping 98.8% of the official release's accuracy, running at over 100 tok/s (102.1 tok/s sustained) on a fanless 16 GB Mac…
+- **Ask HN: How to use left over tokens of LLM subscriptions** — [Hacker News](https://news.ycombinator.com/item?id=51053043)
+- **Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview** — [Hacker News](https://github.com/ErikHellman/kiri/)
+  A fast and beautiful looking text editor for macOS - ErikHellman/kiri
 
 ---
-*Generated at 2026-12-25T15:55:10Z | Sources: HackerNews, TechCrunch AI, The Verge AI, Ars Technica AI, Reddit r/artificial, Reddit r/MachineLearning, Reddit r/LocalLLaMA, Reddit r/ChatGPT*
+*Generated at 2026-12-26T15:08:45Z | Sources: HackerNews, TechCrunch AI, The Verge AI, Ars Technica AI, Reddit r/artificial, Reddit r/MachineLearning, Reddit r/LocalLLaMA, Reddit r/ChatGPT*
