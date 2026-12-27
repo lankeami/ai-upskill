@@ -1,67 +1,64 @@
 ---
 layout: report
-title: "AI Daily Report — 2026-12-26"
-date: 2026-12-26
-companies: ["anthropic", "google", "openai", "xai", "Other/Independent"]
-item_count: 26
+title: "AI Daily Report — 2026-12-27"
+date: 2026-12-27
+companies: ["amazon alexa", "google", "openai", "Other/Independent"]
+item_count: 24
 permalink: /today
 ---
 
-# AI Daily Report — 2026-12-26
+# AI Daily Report — 2026-12-27
 
-## anthropic
-- **I Built a Ruby Compiler** — [Hacker News](https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/)
-  TL;DR: For 6 years, I, along with many contributors, worked on Natalie, an ahead-of-time Ruby compiler. Progress was slow, but fun, until Claude happened. Then I got my mojo back and set GPT-6 to the …
-- **Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?** — [Hacker News](https://news.ycombinator.com/item?id=51050528)
-- **Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails** — [Hacker News](https://twitter.com/_sholtodouglas/status/2136543791209455758)
+## amazon alexa
+- **Pebble mosaic found at the school where Aristotle taught Alexander the Great** — [Hacker News](https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/)
+  Archaeologists at Mieza, Greece, have uncovered a 150-square-meter pebble mosaic at the school where Aristotle taught Alexander the Great.
 
 ## google
-- **How Google builds a data center supply chain AI platform with ADK and MCP** — [Hacker News](https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/)
-  How Google built a governed data center supply chain AI platform using ADK, Gemini, Spanner, BigQuery, and Remote MCP for operators and IDE builders.
+- **Dedicated Cryptanalysis Safeguards for Gemini** — [Hacker News](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)
+  Preventing the use of Gemini for breaking widely used cryptographic schemes
 
 ## openai
-- **Bash is the only tool a coding agent needs** — [Hacker News](https://ytimesy.com/blog/bash-only)
-  I took read, write and edit away from GPT and Claude. All 240 runs passed, on up to 38% fewer input tokens. Opus 5.6 had already stopped using the edit tool.
-
-## xai
-- **Evil Attractor States in LLMs** — [Hacker News](https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms)
-  TL;DR • 
-Headline: When left to talk to another copy of themselves about whatever they wanted to, a number of the models I tested from Mistral, xAI (…
+- **Full Birch and Swinnerton-Dyer Conjecture** — [Hacker News](https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026)
+  Contribute to openai/math development by creating an account on GitHub.
+- **OpenAI announces proof of full BSD conjecture** — [Hacker News](https://twitter.com/danintheory/status/2137083755848438014)
 
 ## Other/Independent
-- **2026 was the year AI pace-quitting became a thing** — [TechCrunch AI](https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/)
-  Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence i…
-- **Astronauts conduct Christmas Eve spacewalk to repair ISS** — [Hacker News](https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/)
+- **North Korean crypto hacks are reportedly powered by AI and social engineering** — [TechCrunch AI](https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/)
+  vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto e…
+- **Study finds AI chatbots abandon safe medical advice when users push back** — [TechCrunch AI](https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/)
+  While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.
+- **Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023** — [Hacker News](https://epoch.ai/data-insights/nvidia-euv-capacity-share)
+  Nvidia's AI chips used an estimated 6–9% of the world's extreme ultraviolet (EUV) lithography capacity in 2026, up from about 1% in 2023.
+- **New Collision Attacks on SHA-512 (37- and 38-step practical collisions)** — [Hacker News](https://eprint.iacr.org/2026/3595)
+  SHA-512 is the 64-bit member of the NIST SHA-2 hash family (FIPS PUB 180-4). Evaluating collision resistance on step-reduced SHA-512 is essential for understanding its remaining security margin. Previ…
+- **Proxmox VE flaw lets container console users run commands as root on the host** — [Hacker News](https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root)
+  spiceterm 3.4.3 fixes a Proxmox VE console flaw that lets a user with access to one container run commands as root on the host. See what we reproduced, what the fix changes, and how to find, patch and…
+- **Stryker – What is mutation testing?** — [Hacker News](https://stryker-mutator.io/docs/)
+  TL; DR: Mutation testing introduces changes to your code, then runs your unit tests against the changed code. It is expected that your unit tests will now fail. If they don't fail, it might indicate y…
+- **OSAI Defense** — [Hacker News](https://osaidefense.org/)
+  OSAI Defense defends open-weight AI, open-source software, fair competition and every American’s ability to build with and benefit from artificial intelligence.
+- **Popular Torrent Site EZTV Hacked, TV Shows Replaced with Windows Malware** — [Hacker News](https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/)
+  Popular torrent site EZTV has been hacked, with its TV show downloads replaced by Windows malware. Nearly all listings we checked pointed to a .zip file that carries the name of the requested episode.…
+- **Ask HN: How are you hoping to build a business in the AI era?** — [Hacker News](https://news.ycombinator.com/item?id=51063812)
+- **Intel GPU D270: Software Ready for Evolving AI Models** — [Hacker News](https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html)
+  Rapid model enablement, strong inference performance, and an open software ecosystem built for the next generation of AI.
+- **Reflections on Gandhi (1949)** — [Hacker News](https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/)
+  This material remains under copyright in some jurisdictions, including the US, and is reproduced here with the kind permission of the Orwell Estate. The Orwell Foundation is an independent charity – p…
+- **Frontier AI arrives in laptop-sized open models approximately 11 months later** — [Hacker News](https://epoch.ai/data-insights/laptop-open-models-eci-gap)
+  Open-weight models under 40 billion parameters match frontier capability an average of 11.2 months later on the Epoch Capabilities Index.
+- **Ask HN: How Would AI Smell?** — [Hacker News](https://news.ycombinator.com/item?id=51069669)
+- **State of Obsidian 2026** — [Hacker News](https://obsidian.md/2026/)
+  What 3,785 people told us about how they use Obsidian, from plugins and sync to AI and collaboration.
+- **Dav1d 1.6.0 Concorde** — [Hacker News](https://jbkempf.com/blog/2026/dav1d-1.6.0/)
+  dav1d 1.6.0 'Concorde' opens a new series: a mostly lock-free task scheduler, leaner frame threading, less memory, faster film grain, and a long list of fixes.
+- **"Goodbye, World " A funeral for coding** — [Hacker News](https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/)
+  On the rain soaked banks of The Thames we gathered. Mourners, celebrants, witnesses, and a choir. Not to praise the future, but to bury it.      The programming community is almost devoid of rituals. …
+- **Japan's word of the year is 'gyurareru', a term for losing your job to AI** — [Hacker News](https://www.nippon.com/en/articles/-/58275)
+  Amid great strides in artificial intelligence, the Japanese dictionary publisher Sanseidō chose gyurareru as its word of the year, which is a verb describing being bested or overtaken by AI.
 - **Abandonment of safe medical advice by LLMs under patient resistance** — [Hacker News](https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F)
-- **The Grug Brained Developer (2022)** — [Hacker News](https://grugbrain.dev/)
-- **Ask HN: When was last time AI answered you honestly "I Don't know"** — [Hacker News](https://news.ycombinator.com/item?id=51060903)
-- **Anacron was backdoored, what now** — [Hacker News](https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/)
-  Anacron got backdoored and nobody noticed for about a year. In this case the effective upstream for Anacron is also the Debian maintainer, but also the backdoor was embedded sufficiently weirdly that …
-- **Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows** — [Hacker News](https://github.com/daedlock/hyperbox)
-  Hyper fast email client for the modern human, written in Rust. Linux, macOS and Windows. - daedlock/hyperbox
-- **OpenPOL: An open project to build an AI that belongs to everyone** — [Hacker News](https://github.com/openpol-world/openpol)
-  The world's greatest AI should belong to everyone. It is being born in the open, and we start by protecting one another. - openpol-world/openpol
-- **Show HN: Rogue – Edit open-weight language models without using a refusal vector** — [Hacker News](https://github.com/italianconcerto/roguelm)
-  Refusal removal for open-weight LLMs by rotating MLP neurons - italianconcerto/roguelm
-- **Hardening Neural Networks for Space** — [Hacker News](https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/)
-  With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardwa...
-- **Lost our home in Georgia to eminent domain for a data center** — [Hacker News](https://twitter.com/Ansleysgarden/status/2135831753877016946)
-- **Dolphin Progress Release 2612** — [Hacker News](https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/)
-  As we go through this holiday season, the Dolphin Team has just the present to lift your spirits. Regardless of whether you've been naughty or nice, these improvements are available to everyone. By no…
-- **Coinbase Hack – $80M+ Stolen** — [Hacker News](https://crypto.news/coinbase-confirms-corporate-funds-theft/)
-  Coinbase has patched a platform vulnerability after corporate funds were stolen amid reports of $80 million in crypto withdrawals. Customer funds remain safe.
-- **Jev 1.16** — [Hacker News](https://typesafe.ai/blog/jev-1-16)
-  TypeSafe AI is an AI lab building machine-native intelligence infrastructure for automation, designed to make decisions within software. Try our first System One Model, Jev, in early access.
-- **860k Travellers' Data, Passport Details Exposed: South Korea's Customs System** — [Hacker News](https://www.ibtimes.sg/860000-travellers-data-passport-details-exposed-ai-powered-hack-breaches-south-koreas-customs-98079)
-  A suspected AI-powered cyberattack breached South Korea's online traveller declaration system, potentially exposing the personal data of 860,000 people.
-- **Sale of Meta smart glasses banned in Netherlands** — [Hacker News](https://www.bbc.com/news/articles/cqdrrd642v36o)
-  Meta said it would appeal, saying the decision was based on "an incorrect assessment" of its products and privacy protections.
-- **What's New in Ruby 4.1** — [Hacker News](https://nithinbekal.com/posts/ruby-4-1/)
-  Nithin Bekal's blog about programming - Ruby, Rails, Vim, Elixir.
-- **Series of failures caused measles epidemic, killed more than 1400 in Bangladesh** — [Hacker News](https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh)
-- **Ask HN: How to use left over tokens of LLM subscriptions** — [Hacker News](https://news.ycombinator.com/item?id=51053043)
-- **Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview** — [Hacker News](https://github.com/ErikHellman/kiri/)
-  A fast and beautiful looking text editor for macOS - ErikHellman/kiri
+- **zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0** — [Hacker News](https://github.com/MuhammadSadiyev/zllm)
+  Fast local LLM inference & SSD document memory in C - MuhammadSadiyev/zllm
+- **PlayStation's new policy allows AI training on player-data and no opt out [video** — [Hacker News](https://www.youtube.com/watch?v=ILOnf8ZRgcY)
 
 ---
-*Generated at 2026-12-26T15:08:45Z | Sources: HackerNews, TechCrunch AI, The Verge AI, Ars Technica AI, Reddit r/artificial, Reddit r/MachineLearning, Reddit r/LocalLLaMA, Reddit r/ChatGPT*
+*Generated at 2026-12-27T15:33:59Z | Sources: HackerNews, TechCrunch AI, The Verge AI, Ars Technica AI, Reddit r/artificial, Reddit r/MachineLearning, Reddit r/LocalLLaMA, Reddit r/ChatGPT*
