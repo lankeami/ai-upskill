@@ -1,64 +1,76 @@
 ---
 layout: report
-title: "AI Daily Report — 2026-12-27"
-date: 2026-12-27
-companies: ["amazon alexa", "google", "openai", "Other/Independent"]
-item_count: 24
+title: "AI Daily Report — 2026-12-28"
+date: 2026-12-28
+companies: ["anthropic", "google", "mistral", "openai", "Other/Independent"]
+item_count: 30
 permalink: /today
 ---
 
-# AI Daily Report — 2026-12-27
+# AI Daily Report — 2026-12-28
 
-## amazon alexa
-- **Pebble mosaic found at the school where Aristotle taught Alexander the Great** — [Hacker News](https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/)
-  Archaeologists at Mieza, Greece, have uncovered a 150-square-meter pebble mosaic at the school where Aristotle taught Alexander the Great.
+## anthropic
+- **Anthropic is stealing researchers' work and banning their accounts?** — [Hacker News](https://twitter.com/centendwiz/status/2137249654743941211)
+- **Anthropic engineer confirms putting a trojan in Claude Desktop** — [Hacker News](https://twitter.com/addyosmani/status/2137276318526148657)
+- **Researchers use RH lean formalization to leap frog Qwens's math abilities** — [Hacker News](https://arxiv.org/abs/2612.32252)
+  In November 2026, Levent Alpöge released a proof of the Riemann hypothesis developed with Claude, ending a 167-year search. The accompanying library spans more than 17 million lines of Lean. Replaying…
+- **Anthropic engineer: "Claude should be allowed to kill in some circumstances"** — [Hacker News](https://twitter.com/nicodalporto/status/2137242152950452287)
 
 ## google
-- **Dedicated Cryptanalysis Safeguards for Gemini** — [Hacker News](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)
-  Preventing the use of Gemini for breaking widely used cryptographic schemes
+- **Google says it’s adding guardrails to prevent Gemini from weakening cryptography** — [TechCrunch AI](https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/)
+  It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.
+- **Backdoor in Debian Linux** — [Hacker News](https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html)
+  Google just discovered a backdoor in Debian Linux: During an audit of Debian packages, we discovered a backdoor in anacron affecting versions 2.3-46 through 2.3-53. This backdoor allows an attacker to…
+
+## mistral
+- **Mistral AI discloses breach, asks users to rotate credentials** — [Hacker News](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/)
+  Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November.
 
 ## openai
-- **Full Birch and Swinnerton-Dyer Conjecture** — [Hacker News](https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026)
-  Contribute to openai/math development by creating an account on GitHub.
-- **OpenAI announces proof of full BSD conjecture** — [Hacker News](https://twitter.com/danintheory/status/2137083755848438014)
+- **SomebodyGPT – Humans Replace AI** — [Hacker News](https://somebodygpt.com/)
+  Slower, moodier and wrong more often. Ask it anything, or be the upgrade.
 
 ## Other/Independent
-- **North Korean crypto hacks are reportedly powered by AI and social engineering** — [TechCrunch AI](https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/)
-  vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto e…
-- **Study finds AI chatbots abandon safe medical advice when users push back** — [TechCrunch AI](https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/)
-  While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.
-- **Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023** — [Hacker News](https://epoch.ai/data-insights/nvidia-euv-capacity-share)
-  Nvidia's AI chips used an estimated 6–9% of the world's extreme ultraviolet (EUV) lithography capacity in 2026, up from about 1% in 2023.
-- **New Collision Attacks on SHA-512 (37- and 38-step practical collisions)** — [Hacker News](https://eprint.iacr.org/2026/3595)
-  SHA-512 is the 64-bit member of the NIST SHA-2 hash family (FIPS PUB 180-4). Evaluating collision resistance on step-reduced SHA-512 is essential for understanding its remaining security margin. Previ…
-- **Proxmox VE flaw lets container console users run commands as root on the host** — [Hacker News](https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root)
-  spiceterm 3.4.3 fixes a Proxmox VE console flaw that lets a user with access to one container run commands as root on the host. See what we reproduced, what the fix changes, and how to find, patch and…
-- **Stryker – What is mutation testing?** — [Hacker News](https://stryker-mutator.io/docs/)
-  TL; DR: Mutation testing introduces changes to your code, then runs your unit tests against the changed code. It is expected that your unit tests will now fail. If they don't fail, it might indicate y…
-- **OSAI Defense** — [Hacker News](https://osaidefense.org/)
-  OSAI Defense defends open-weight AI, open-source software, fair competition and every American’s ability to build with and benefit from artificial intelligence.
-- **Popular Torrent Site EZTV Hacked, TV Shows Replaced with Windows Malware** — [Hacker News](https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/)
-  Popular torrent site EZTV has been hacked, with its TV show downloads replaced by Windows malware. Nearly all listings we checked pointed to a .zip file that carries the name of the requested episode.…
-- **Ask HN: How are you hoping to build a business in the AI era?** — [Hacker News](https://news.ycombinator.com/item?id=51063812)
-- **Intel GPU D270: Software Ready for Evolving AI Models** — [Hacker News](https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html)
-  Rapid model enablement, strong inference performance, and an open software ecosystem built for the next generation of AI.
-- **Reflections on Gandhi (1949)** — [Hacker News](https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/)
-  This material remains under copyright in some jurisdictions, including the US, and is reproduced here with the kind permission of the Orwell Estate. The Orwell Foundation is an independent charity – p…
-- **Frontier AI arrives in laptop-sized open models approximately 11 months later** — [Hacker News](https://epoch.ai/data-insights/laptop-open-models-eci-gap)
-  Open-weight models under 40 billion parameters match frontier capability an average of 11.2 months later on the Epoch Capabilities Index.
-- **Ask HN: How Would AI Smell?** — [Hacker News](https://news.ycombinator.com/item?id=51069669)
-- **State of Obsidian 2026** — [Hacker News](https://obsidian.md/2026/)
-  What 3,785 people told us about how they use Obsidian, from plugins and sync to AI and collaboration.
+- **2026 was the year that AI changed security forever** — [Ars Technica AI](https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/)
+  The good, the bad, and the hype of AI's role in today's security regimens.
+- **Trump refuses to sign tougher AI export control bill — but will let it become law** — [The Verge AI](https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act)
+  President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on S…
+- **I’m ready to hand my inbox over to AI** — [The Verge AI](https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents)
+  I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managin…
+- **The year AI broke our faith in the written world** — [The Verge AI](https://www.theverge.com/tech/1062023/pangram-ai-writing-2026)
+  AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose…
+- **The AI race to where?** — [The Verge AI](https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win)
+  Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending ex…
+- **Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’** — [TechCrunch AI](https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/)
+  A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III."
+- **Asia-Pacific ends 2026 on high cyber alert** — [TechCrunch AI](https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/)
+  Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.
+- **Major breach of Ansible's official registry** — [Hacker News](https://lava.security/blog/ansible-galaxy-compromise)
+  Lava uncovered an exploited zero-day in Ansible’s official registry, a supply chain risk for organizations worldwide. See how to verify your collections.
+- **Geoffrey Hinton wants open weights banned** — [Hacker News](https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban)
+  Hinton would ban open weights on powerful AI models and test AI like new drugs. Amazon’s cloud chief has called his nuclear comparison dangerous.
+- **M4 Max on Linux: up to 2.8× the battery life** — [Hacker News](https://axxzywastaken.github.io/aurora-feed/)
+  Measured battery life of a 16-inch M4 Max MacBook Pro running Linux, before and after: 32% to 64% less power. Where the gains come from in plain English, plus a live changelog of the public Linux, Mes…
+- **US launches airstrikes on Cuba** — [Hacker News](https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1)
+- **Scientists found the missing nutrients bees need, boosting colonies up to 15x** — [Hacker News](https://www.sciencedaily.com/releases/2026/12/261220203223.htm)
+  Researchers discovered that supplying missing pollen nutrients enabled honeybee colonies to raise up to 15 times as many developing young to the pupal stage. More recent field trials of a related feed…
 - **Dav1d 1.6.0 Concorde** — [Hacker News](https://jbkempf.com/blog/2026/dav1d-1.6.0/)
   dav1d 1.6.0 'Concorde' opens a new series: a mostly lock-free task scheduler, leaner frame threading, less memory, faster film grain, and a long list of fixes.
-- **"Goodbye, World " A funeral for coding** — [Hacker News](https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/)
-  On the rain soaked banks of The Thames we gathered. Mourners, celebrants, witnesses, and a choir. Not to praise the future, but to bury it.      The programming community is almost devoid of rituals. …
+- **Jucheware: The Everyday Software of North Korean IT Workers [video]** — [Hacker News](https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers)
+  While North Korean cyberattacks face intense scrutiny, the everyday, non-adversarial software developed by the DPRK remains a black box. ...
+- **New stool test detects 90% of colorectal cancer cases** — [Hacker News](https://www.sciencedaily.com/releases/2026/12/261220230524.htm)
+  Scientists have discovered that subtle differences in gut bacteria can reveal the presence of colorectal cancer with remarkable accuracy. Their machine learning tool detected 90% of cancer cases using…
+- **Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023** — [Hacker News](https://epoch.ai/data-insights/nvidia-euv-capacity-share)
+  Nvidia's AI chips used an estimated 6–9% of the world's extreme ultraviolet (EUV) lithography capacity in 2026, up from about 1% in 2023.
 - **Japan's word of the year is 'gyurareru', a term for losing your job to AI** — [Hacker News](https://www.nippon.com/en/articles/-/58275)
   Amid great strides in artificial intelligence, the Japanese dictionary publisher Sanseidō chose gyurareru as its word of the year, which is a verb describing being bested or overtaken by AI.
-- **Abandonment of safe medical advice by LLMs under patient resistance** — [Hacker News](https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F)
-- **zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0** — [Hacker News](https://github.com/MuhammadSadiyev/zllm)
-  Fast local LLM inference & SSD document memory in C - MuhammadSadiyev/zllm
-- **PlayStation's new policy allows AI training on player-data and no opt out [video** — [Hacker News](https://www.youtube.com/watch?v=ILOnf8ZRgcY)
+- **Intel GPU D270: Software Ready for Evolving AI Models** — [Hacker News](https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html)
+  Rapid model enablement, strong inference performance, and an open software ecosystem built for the next generation of AI.
+- **Sinclair's Mysterious Japanese Laptop** — [Hacker News](https://nemanjatrifunovic.substack.com/p/sinclairs-mysterious-japanese-laptop)
+- **AI in 2050: Three obsessions and a utopia** — [Hacker News](https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/)
+- **AI debt insurance cost surges to record level** — [Hacker News](https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de)
+- **New Collision Attacks on SHA-512** — [Hacker News](https://eprint.iacr.org/2026/3595)
+  SHA-512 is the 64-bit member of the NIST SHA-2 hash family (FIPS PUB 180-4). Evaluating collision resistance on step-reduced SHA-512 is essential for understanding its remaining security margin. Previ…
 
 ---
-*Generated at 2026-12-27T15:33:59Z | Sources: HackerNews, TechCrunch AI, The Verge AI, Ars Technica AI, Reddit r/artificial, Reddit r/MachineLearning, Reddit r/LocalLLaMA, Reddit r/ChatGPT*
+*Generated at 2026-12-28T19:20:43Z | Sources: HackerNews, TechCrunch AI, The Verge AI, Ars Technica AI, Reddit r/artificial, Reddit r/MachineLearning, Reddit r/LocalLLaMA, Reddit r/ChatGPT*
